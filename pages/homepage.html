@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Faris Space Portfolio - MERN Stack Developer crafting digital universes with code. Explore innovative web applications and cosmic coding adventures."
+    />
+    <meta
+      name="keywords"
+      content="MERN Stack Developer, Web Developer, Portfolio, Muhammed Faris, JavaScript, React, Node.js"
+    />
+    <meta name="author" content="Muhammed Faris" />
+    <title>HomePage</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <script
+      type="module"
+      async
+      src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Ffarisspac2591back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.12"
+    ></script>
+    <script
+      type="module"
+      defer
+      src="https://static.rocket.new/rocket-shot.js?v=0.0.2"
+    ></script>
+  </head>
+  <body class="relative overflow-x-hidden">
+    <!-- Cosmic Background with Animated Stars -->
+    <div id="cosmic-background" class="fixed inset-0 z-0 bg-background">
+      <canvas id="stars-canvas" class="absolute inset-0 w-full h-full"></canvas>
+      <div
+        class="absolute inset-0 bg-gradient-to-b from-primary-900/20 via-transparent to-secondary-900/30"
+      ></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header
+      class="fixed top-0 left-0 right-0 z-50 backdrop-cosmic cosmic-border-b"
+    >
+      <nav class="container-custom py-4">
+        <div class="flex items-center justify-between">
+          <!-- Logo -->
+          <a href="homepage.html" class="flex items-center space-x-3 group">
+            <div class="relative">
+              <svg
+                class="w-12 h-12 transition-transform duration-300 group-hover:scale-110"
+                viewBox="0 0 48 48"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="24"
+                  cy="24"
+                  r="22"
+                  stroke="url(#logo-gradient)"
+                  stroke-width="2"
+                  class="animate-pulse-glow"
+                />
+                <path
+                  d="M24 8L28 18H38L30 24L34 34L24 28L14 34L18 24L10 18H20L24 8Z"
+                  fill="url(#logo-gradient)"
+                />
+                <defs>
+                  <linearGradient
+                    id="logo-gradient"
+                    x1="0%"
+                    y1="0%"
+                    x2="100%"
+                    y2="100%"
+                  >
+                    <stop offset="0%" style="stop-color: #00d4ff" />
+                    <stop offset="100%" style="stop-color: #360185" />
+                  </linearGradient>
+                </defs>
+              </svg>
+              <div class="absolute inset-0 cosmic-glow-sm rounded-full"></div>
+            </div>
+            <span
+              class="font-heading text-xl font-bold gradient-text hidden sm:block"
+              >PORTFOLIO</span
+            >
+          </a>
+
+          <!-- Desktop Navigation -->
+          <div class="hidden md:flex items-center space-x-8">
+            <a href="homepage.html" class="link-nav text-accent">Home</a>
+            <a href="about.html" class="link-nav">About</a>
+            <a href="skills.html" class="link-nav">Skills</a>
+            <a href="contact.html" class="btn-primary">Contact</a>
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <button
+            id="mobile-menu-btn"
+            class="md:hidden p-2 text-text-primary hover:text-accent transition-colors"
+            aria-label="Toggle mobile menu"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4 space-y-3">
+          <a href="homepage.html" class="block link-nav text-accent py-2"
+            >Home</a
+          >
+          <a href="about.html" class="block link-nav py-2">About</a>
+          <a href="skills.html" class="block link-nav py-2">Skills</a>
+          <a href="contact.html" class="block link-nav py-2">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="relative z-10 pt-20">
+      <!-- Hero Section -->
+      <section
+        class="section min-h-screen flex items-center relative overflow-hidden"
+      >
+        <div class="container-custom">
+          <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <!-- Hero Content -->
+            <div class="space-y-8 animate-slide-up">
+              <div class="space-y-4">
+                <div
+                  class="inline-flex items-center space-x-2 badge-accent animate-fade-in"
+                >
+                  <span
+                    class="w-2 h-2 bg-accent rounded-full animate-pulse"
+                  ></span>
+                  <span>Available for Opportunities</span>
+                </div>
+                <h1 class="heading-hero gradient-text">
+                  Full-Stack
+                  <span class="block text-glow-strong">Web Developer</span>
+                </h1>
+                <p class="body-large text-text-secondary max-w-xl">
+                  Hi, I'm
+                  <span class="text-accent font-semibold">Muhammed Faris</span>,
+                  a MERN Stack Developer on a mission to build powerful web
+                  applications. Blending creativity, performance, and modern
+                  technologies to create meaningful digital experiences.
+                </p>
+              </div>
+
+              <!-- CTA Buttons -->
+              <div class="flex flex-wrap gap-4">
+               
+                <a href="contact.html" class="btn-secondary group">
+                  <span>Get in Touch</span>
+                  <svg
+                    class="w-5 h-5 ml-2 transition-transform group-hover:scale-110"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"
+                    />
+                  </svg>
+                </a>
+              </div>
+
+              <!-- Social Links -->
+              <div class="flex items-center space-x-6 pt-4">
+                <a
+                  href="https://github.com/muhammedfariis"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-text-secondary hover:text-accent transition-colors cosmic-glow-sm p-2 rounded-lg"
+                  aria-label="GitHub Profile"
+                >
+                  <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                      d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                    />
+                  </svg>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/muhammed-faris-431270375/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-text-secondary hover:text-accent transition-colors cosmic-glow-sm p-2 rounded-lg"
+                  aria-label="LinkedIn Profile"
+                >
+                  <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                      d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                    />
+                  </svg>
+                </a>
+                <a
+                  href="https://www.instagram.com/faaris.in/?__pwa=1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-text-secondary hover:text-accent transition-colors cosmic-glow-sm p-2 rounded-lg"
+                  aria-label="Instagram Profile"
+                >
+                  <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                      d="M7 2C4.243 2 2 4.243 2 7v10c0 2.757 2.243 5 5 5h10c2.757 0 5-2.243 5-5V7c0-2.757-2.243-5-5-5H7zm10 2a3 3 0 013 3v10a3 3 0 01-3 3H7a3 3 0 01-3-3V7a3 3 0 013-3h10zm-5 3.5A5.5 5.5 0 1017.5 13 5.507 5.507 0 0012 7.5zm0 9A3.5 3.5 0 1115.5 13 3.504 3.504 0 0112 16.5zM18 6.2a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Astronaut Animation -->
+            <div class="relative lg:block hidden">
+              <div class="relative w-full h-[600px] animate-float">
+                <img
+                  src="/public/back.png"
+                  alt="Astronaut floating in cosmic space representing digital exploration and innovation"
+                  class="w-full h-full object-contain drop-shadow-2xl"
+                  onerror="this.src='https://images.pexels.com/photos/2159/flight-sky-earth-space.jpg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;"
+                />
+                <div
+                  class="absolute inset-0 cosmic-glow-lg rounded-full blur-3xl opacity-50"
+                ></div>
+              </div>
+
+              <!-- Floating Planets Navigation -->
+              <div
+                class="absolute top-20 -left-10 animate-float"
+                style="animation-delay: 0.5s"
+              >
+                <a
+                  href="about.html"
+                  class="block w-20 h-20 rounded-full bg-gradient-to-br from-primary-500 to-primary-700 cosmic-glow flex items-center justify-center group hover:scale-110 transition-transform"
+                >
+                  <span
+                    class="text-xs font-heading text-white opacity-0 group-hover:opacity-100 transition-opacity"
+                    >About</span
+                  >
+                </a>
+              </div>
+              <div
+                class="absolute top-40 -right-10 animate-float"
+                style="animation-delay: 1s"
+              >
+                <a
+                  href="skills.html"
+                  class="block w-16 h-16 rounded-full bg-gradient-to-br from-accent-400 to-accent-600 cosmic-glow flex items-center justify-center group hover:scale-110 transition-transform"
+                >
+                  <span
+                    class="text-xs font-heading text-white opacity-0 group-hover:opacity-100 transition-opacity"
+                    >Skills</span
+                  >
+                </a>
+              </div>
+              <div
+                class="absolute bottom-32 -left-8 animate-float"
+                style="animation-delay: 1.5s"
+              >
+                <a
+                  href="contact.html"
+                  class="block w-14 h-14 rounded-full bg-gradient-to-br from-success-400 to-success-600 cosmic-glow flex items-center justify-center group hover:scale-110 transition-transform"
+                >
+                  <span
+                    class="text-xs font-heading text-white opacity-0 group-hover:opacity-100 transition-opacity"
+                    >Connect</span
+                  >
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div
+          class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce"
+        >
+          <svg
+            class="w-6 h-6 text-accent"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M19 14l-7 7m0 0l-7-7m7 7V3"
+            />
+          </svg>
+        </div>
+      </section>
+
+      <!-- Featured Projects Preview -->
+      <section
+        class="section bg-gradient-to-b from-transparent to-surface-900/30"
+      >
+        <div class="container-custom">
+          <div class="text-center space-y-4 mb-16 animate-slide-up">
+            <h2 class="heading-2 gradient-text">Featured Projects</h2>
+            <p class="body-large text-text-secondary max-w-2xl mx-auto">
+              Explore my latest work where innovation meets functionality
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Project Card 1 -->
+            <article class="card-interactive group">
+              <div
+                class="relative overflow-hidden rounded-lg mb-4 aspect-video"
+              >
+                <img
+                  src="https://img.rocket.new/generatedImages/rocket_gen_img_13c88ec5f-1766506115316.png"
+                  alt="E-commerce platform dashboard showing analytics and product management interface"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  onerror="this.src='https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-background to-transparent opacity-60"
+                ></div>
+              </div>
+              <div class="space-y-3">
+                <div class="flex items-center space-x-2">
+                  <span class="badge-primary">Node.js</span>
+                  <span class="badge-accent">Express.js</span>
+                  <span class="badge-accent">Student-Management</span>
+                </div>
+                <h3
+                  class="heading-4 text-text-primary group-hover:text-accent transition-colors"
+                >
+                  Attendence-Marker
+                </h3>
+                <p class="body-small text-text-secondary">
+                  Built a MERN stack application to digitally record and manage
+                  attendance with secure authentication. Implemented role-based
+                  access, accurate data storage, and efficient backend APIs.
+                  Focused on reliability, scalability, and clean user
+                  experience..
+                </p>
+                <a
+                  href="https://github.com/muhammedfariis/Students-Management-System"
+                  class="inline-flex items-center text-accent hover:text-accent-400 transition-colors"
+                >
+                  <span class="text-sm font-medium">View Project</span>
+                  <svg
+                    class="w-4 h-4 ml-1"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 5l7 7-7 7"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project Card 2 -->
+            <article class="card-interactive group">
+              <div
+                class="relative overflow-hidden rounded-lg mb-4 aspect-video"
+              >
+                <img
+                  src="https://img.rocket.new/generatedImages/rocket_gen_img_1cc153126-1764661263087.png"
+                  alt="Social media analytics dashboard displaying engagement metrics and user statistics"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  onerror="this.src='https://images.pixabay.com/photo/2016/11/27/21/42/stock-1863880_1280.jpg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-background to-transparent opacity-60"
+                ></div>
+              </div>
+              <div class="space-y-3">
+                <div class="flex items-center space-x-2">
+                  <span class="badge-primary">Express.js</span>
+                  <span class="badge-success">Node.js</span>
+                  <span class="badge-success">Javascript</span>
+                  <span class="badge-success">Chat-Application</span>
+                </div>
+                <h3
+                  class="heading-4 text-text-primary group-hover:text-accent transition-colors"
+                >
+                  Chat-App
+                </h3>
+                <p class="body-small text-text-secondary">
+                  Developed a real-time chat application using the MERN stack
+                  and Socket.IO for instant bi-directional communication.
+                  Implemented user authentication, private chat rooms, and
+                  real-time message delivery. Designed for scalability, low
+                  latency, and a smooth user experience.
+                </p>
+                <a
+                  href="https://github.com/muhammedfariis/chatApp"
+                  class="inline-flex items-center text-accent hover:text-accent-400 transition-colors"
+                >
+                  <span class="text-sm font-medium">View Project</span>
+                  <svg
+                    class="w-4 h-4 ml-1"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 5l7 7-7 7"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project Card 3 -->
+            <article class="card-interactive group">
+              <div
+                class="relative overflow-hidden rounded-lg mb-4 aspect-video"
+              >
+                <img
+                  src="https://img.rocket.new/generatedImages/rocket_gen_img_147f0032c-1766474702914.png"
+                  alt="Task management application interface with kanban board and project tracking features"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  onerror="this.src='https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-background to-transparent opacity-60"
+                ></div>
+              </div>
+              <div class="space-y-3">
+                <div class="flex items-center space-x-2">
+                  <span class="badge-primary">Node.js</span>
+                  <span class="badge-accent">Express.js</span>
+                  <span class="badge-accent">Html</span>
+                  <span class="badge-accent">Css</span>
+                  <span class="badge-accent">Javascript</span>
+                </div>
+                <h3
+                  class="heading-4 text-text-primary group-hover:text-accent transition-colors"
+                >
+                  Daily-Journal
+                </h3>
+                <p class="body-small text-text-secondary">
+                  Developed a secure MERN stack application for creating and
+                  managing personal daily journal entries. Implemented user
+                  authentication, CRUD operations, and persistent data storage.
+                  Focused on privacy, clean UI, and reliable backend
+                  performance.
+                </p>
+                <a
+                  href="https://github.com/muhammedfariis/daily-journal-app"
+                  class="inline-flex items-center text-accent hover:text-accent-400 transition-colors"
+                >
+                  <span class="text-sm font-medium">View Project</span>
+                  <svg
+                    class="w-4 h-4 ml-1"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 5l7 7-7 7"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="text-center mt-12">
+            <a href="https://github.com/muhammedfariis" class="btn-accent">
+              View All Projects
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Highlight -->
+      <section class="section">
+        <div class="container-custom">
+          <div class="text-center space-y-4 mb-16 animate-slide-up">
+            <h2 class="heading-2 gradient-text">Tech Stack</h2>
+            <p class="body-large text-text-secondary max-w-2xl mx-auto">
+              Technologies I use to build tomorrow's web experiences
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6">
+            <!-- MongoDB -->
+            <div class="card-hover text-center space-y-3">
+              <div
+                class="w-16 h-16 mx-auto bg-success/10 rounded-xl flex items-center justify-center cosmic-glow-sm"
+              >
+                <svg
+                  class="w-10 h-10 text-success"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M17.193 9.555c-1.264-5.58-4.252-7.414-4.573-8.115-.28-.394-.53-.954-.735-1.44-.036.495-.055.685-.523 1.184-.723.566-4.438 3.682-4.74 10.02-.282 5.912 4.27 9.435 4.888 9.884l.07.05A73.49 73.49 0 0111.91 24h.481c.114-1.032.284-2.056.51-3.07.417-.296 4.604-3.254 4.291-11.375z"
+                  />
+                </svg>
+              </div>
+              <h3 class="font-heading text-sm font-semibold text-text-primary">
+                MongoDB
+              </h3>
+            </div>
+
+            <!-- Express -->
+            <div class="card-hover text-center space-y-3">
+              <div
+                class="w-16 h-16 mx-auto bg-text-secondary/10 rounded-xl flex items-center justify-center cosmic-glow-sm"
+              >
+                <svg
+                  class="w-10 h-10 text-text-secondary"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M24 18.588a1.529 1.529 0 01-1.895-.72l-3.45-4.771-.5-.667-4.003 5.444a1.466 1.466 0 01-1.802.708l5.158-6.92-4.798-6.251a1.595 1.595 0 011.9.666l3.576 4.83 3.596-4.81a1.435 1.435 0 011.788-.668L21.708 7.9l-2.522 3.283a.666.666 0 000 .994l4.804 6.412zM.002 11.576l.42-2.075c1.154-4.103 5.858-5.81 9.094-3.27 1.895 1.489 2.368 3.597 2.275 5.973H1.116C.943 16.447 4.005 19.009 7.92 17.7a4.078 4.078 0 002.582-2.876c.207-.666.548-.78 1.174-.588a5.417 5.417 0 01-2.589 3.957 6.272 6.272 0 01-7.306-.933 6.575 6.575 0 01-1.64-3.858c0-.235-.08-.455-.134-.666A88.33 88.33 0 010 11.577zm1.127-.286h9.654c-.06-3.076-2.001-5.258-4.59-5.278-2.882-.04-4.944 2.094-5.071 5.264z"
+                  />
+                </svg>
+              </div>
+              <h3 class="font-heading text-sm font-semibold text-text-primary">
+                Express
+              </h3>
+            </div>
+
+            <!-- React -->
+            <div class="card-hover text-center space-y-3">
+              <div
+                class="w-16 h-16 mx-auto bg-accent/10 rounded-xl flex items-center justify-center cosmic-glow-sm"
+              >
+                <svg
+                  class="w-10 h-10 text-accent"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"
+                  />
+                </svg>
+              </div>
+              <h3 class="font-heading text-sm font-semibold text-text-primary">
+                React
+              </h3>
+            </div>
+
+            <!-- Node.js -->
+            <div class="card-hover text-center space-y-3">
+              <div
+                class="w-16 h-16 mx-auto bg-success/10 rounded-xl flex items-center justify-center cosmic-glow-sm"
+              >
+                <svg
+                  class="w-10 h-10 text-success"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M11.998,24c-0.321,0-0.641-0.084-0.922-0.247l-2.936-1.737c-0.438-0.245-0.224-0.332-0.08-0.383 c0.585-0.203,0.703-0.25,1.328-0.604c0.065-0.037,0.151-0.023,0.218,0.017l2.256,1.339c0.082,0.045,0.197,0.045,0.272,0l8.795-5.076 c0.082-0.047,0.134-0.141,0.134-0.238V6.921c0-0.099-0.053-0.192-0.137-0.242l-8.791-5.072c-0.081-0.047-0.189-0.047-0.271,0 L3.075,6.68C2.99,6.729,2.936,6.825,2.936,6.921v10.15c0,0.097,0.054,0.189,0.139,0.235l2.409,1.392 c1.307,0.654,2.108-0.116,2.108-0.89V7.787c0-0.142,0.114-0.253,0.256-0.253h1.115c0.139,0,0.255,0.112,0.255,0.253v10.021 c0,1.745-0.95,2.745-2.604,2.745c-0.508,0-0.909,0-2.026-0.551L2.28,18.675c-0.57-0.329-0.922-0.945-0.922-1.604V6.921 c0-0.659,0.353-1.275,0.922-1.603l8.795-5.082c0.557-0.315,1.296-0.315,1.848,0l8.794,5.082c0.57,0.329,0.924,0.944,0.924,1.603 v10.15c0,0.659-0.354,1.273-0.924,1.604l-8.794,5.078C12.643,23.916,12.324,24,11.998,24z M19.099,13.993 c0-1.9-1.284-2.406-3.987-2.763c-2.731-0.361-3.009-0.548-3.009-1.187c0-0.528,0.235-1.233,2.258-1.233 c1.807,0,2.473,0.389,2.747,1.607c0.024,0.115,0.129,0.199,0.247,0.199h1.141c0.071,0,0.138-0.031,0.186-0.081 c0.048-0.054,0.074-0.123,0.067-0.196c-0.177-2.098-1.571-3.076-4.388-3.076c-2.508,0-4.004,1.058-4.004,2.833 c0,1.925,1.488,2.457,3.895,2.695c2.88,0.282,3.103,0.703,3.103,1.269c0,0.983-0.789,1.402-2.642,1.402 c-2.327,0-2.839-0.584-3.011-1.742c-0.02-0.124-0.126-0.215-0.253-0.215h-1.137c-0.141,0-0.254,0.112-0.254,0.253 c0,1.482,0.806,3.248,4.655,3.248C17.501,17.007,19.099,15.91,19.099,13.993z"
+                  />
+                </svg>
+              </div>
+              <h3 class="font-heading text-sm font-semibold text-text-primary">
+                Node.js
+              </h3>
+            </div>
+
+            <!-- JavaScript -->
+            <div class="card-hover text-center space-y-3">
+              <div
+                class="w-16 h-16 mx-auto bg-warning/10 rounded-xl flex items-center justify-center cosmic-glow-sm"
+              >
+                <svg
+                  class="w-10 h-10 text-warning"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"
+                  />
+                </svg>
+              </div>
+              <h3 class="font-heading text-sm font-semibold text-text-primary">
+                JavaScript
+              </h3>
+            </div>
+
+            <!-- Tailwind CSS -->
+            <div class="card-hover text-center space-y-3">
+              <div
+                class="w-16 h-16 mx-auto bg-accent/10 rounded-xl flex items-center justify-center cosmic-glow-sm"
+              >
+                <svg
+                  class="w-10 h-10 text-accent"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z"
+                  />
+                </svg>
+              </div>
+              <h3 class="font-heading text-sm font-semibold text-text-primary">
+                Tailwind
+              </h3>
+            </div>
+          </div>
+
+          <div class="text-center mt-12">
+            <a href="skills.html" class="btn-secondary"> Explore All Skills </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call to Action -->
+      <section class="section bg-gradient-cosmic relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+          <div
+            class="absolute top-0 left-0 w-96 h-96 bg-accent rounded-full blur-3xl"
+          ></div>
+          <div
+            class="absolute bottom-0 right-0 w-96 h-96 bg-primary rounded-full blur-3xl"
+          ></div>
+        </div>
+        <div class="container-custom relative z-10">
+          <div class="max-w-3xl mx-auto text-center space-y-8">
+            <h2 class="heading-2 text-white">
+              Ready to Launch Your Next Project?
+            </h2>
+            <p class="body-large text-white/80">
+              Let's collaborate and create something extraordinary together.
+              Whether it's a new project or joining your team, I'm ready to
+              bring innovative solutions to life.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+              <a href="contact.html" class="btn-accent">
+                Start a Conversation
+              </a>
+              <a
+                href="https://github.com/muhammedfariis"
+                class="btn-ghost bg-white/10 hover:bg-white/20"
+              >
+                View My Work
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 bg-surface-900 cosmic-border-t">
+      <div class="container-custom py-12">
+        <div class="grid md:grid-cols-3 gap-8 mb-8">
+          <!-- Brand -->
+          <div class="space-y-4">
+            <div class="flex items-center space-x-3">
+              <svg
+                class="w-10 h-10"
+                viewBox="0 0 48 48"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="24"
+                  cy="24"
+                  r="22"
+                  stroke="url(#footer-gradient)"
+                  stroke-width="2"
+                />
+                <path
+                  d="M24 8L28 18H38L30 24L34 34L24 28L14 34L18 24L10 18H20L24 8Z"
+                  fill="url(#footer-gradient)"
+                />
+                <defs>
+                  <linearGradient
+                    id="footer-gradient"
+                    x1="0%"
+                    y1="0%"
+                    x2="100%"
+                    y2="100%"
+                  >
+                    <stop offset="0%" style="stop-color: #00d4ff" />
+                    <stop offset="100%" style="stop-color: #360185" />
+                  </linearGradient>
+                </defs>
+              </svg>
+              <span class="font-heading text-xl font-bold gradient-text"
+                >PORTFOLIO</span
+              >
+            </div>
+            <p class="body-small text-text-secondary">
+              Building tomorrow's web experiences today with creativity and
+              technical excellence.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="space-y-4">
+            <h3 class="font-heading text-lg font-semibold text-text-primary">
+              Quick Links
+            </h3>
+            <nav class="flex flex-col space-y-2">
+              <a href="about.html" class="link-nav text-sm">About Me</a>
+              <a href="skills.html" class="link-nav text-sm">Skills</a>
+              <a href="contact.html" class="link-nav text-sm">Contact</a>
+            </nav>
+          </div>
+
+          <!-- Connect -->
+          <div class="space-y-4">
+            <h3 class="font-heading text-lg font-semibold text-text-primary">
+              Connect
+            </h3>
+            <div class="flex space-x-4">
+              <a
+                href="https://github.com/muhammedfaris"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-text-secondary hover:text-accent transition-colors"
+                aria-label="GitHub"
+              >
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://linkedin.com/in/muhammedfaris"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-text-secondary hover:text-accent transition-colors"
+                aria-label="LinkedIn"
+              >
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://www.instagram.com/faaris.in/?__pwa=1"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-text-secondary hover:text-accent transition-colors"
+                aria-label="Instagram"
+              >
+                <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 27">
+                  <path
+                    d="M7 2C4.243 2 2 4.243 2 7v10c0 2.757 2.243 5 5 5h10c2.757 0 5-2.243 5-5V7c0-2.757-2.243-5-5-5H7zm10 2a3 3 0 013 3v10a3 3 0 01-3 3H7a3 3 0 01-3-3V7a3 3 0 013-3h10zm-5 3.5A5.5 5.5 0 1017.5 13 5.507 5.507 0 0012 7.5zm0 9A3.5 3.5 0 1115.5 13 3.504 3.504 0 0112 16.5zM18 6.2a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="divider mb-8"></div>
+
+        <div
+          class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0"
+        >
+          <p class="body-small text-text-secondary">
+            © 2025 Muhammed Faris. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Custom Cursor -->
+    <div
+      id="custom-cursor"
+      class="fixed w-6 h-6 border-2 border-accent rounded-full pointer-events-none z-50 transition-transform duration-100 hidden lg:block"
+      style="transform: translate(-50%, -50%)"
+    ></div>
+    <div
+      id="cursor-trail"
+      class="fixed w-2 h-2 bg-accent rounded-full pointer-events-none z-50 opacity-50 hidden lg:block"
+      style="transform: translate(-50%, -50%)"
+    ></div>
+
+    <script>
+      // Mobile Menu Toggle
+      const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      mobileMenuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      // Cosmic Background Animation
+      const canvas = document.getElementById("stars-canvas");
+      const ctx = canvas.getContext("2d");
+      let stars = [];
+      let animationId;
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        initStars();
+      }
+
+      function initStars() {
+        stars = [];
+        const numStars = Math.floor((canvas.width * canvas.height) / 8000);
+        for (let i = 0; i < numStars; i++) {
+          stars.push({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height,
+            radius: Math.random() * 1.5,
+            opacity: Math.random(),
+            speed: Math.random() * 0.5 + 0.1,
+          });
+        }
+      }
+
+      function drawStars() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        stars.forEach((star) => {
+          ctx.beginPath();
+          ctx.arc(star.x, star.y, star.radius, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(0, 212, 255, ${star.opacity})`;
+          ctx.fill();
+
+          // Twinkle effect
+          star.opacity += (Math.random() - 0.5) * 0.02;
+          star.opacity = Math.max(0.1, Math.min(1, star.opacity));
+
+          // Slow drift
+          star.y += star.speed;
+          if (star.y > canvas.height) {
+            star.y = 0;
+            star.x = Math.random() * canvas.width;
+          }
+        });
+        animationId = requestAnimationFrame(drawStars);
+      }
+
+      window.addEventListener("resize", resizeCanvas);
+      resizeCanvas();
+      drawStars();
+
+      // Custom Cursor
+      const cursor = document.getElementById("custom-cursor");
+      const cursorTrail = document.getElementById("cursor-trail");
+      let mouseX = 0,
+        mouseY = 0;
+      let trailX = 0,
+        trailY = 0;
+
+      document.addEventListener("mousemove", (e) => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+        cursor.style.left = mouseX + "px";
+        cursor.style.top = mouseY + "px";
+      });
+
+      function animateTrail() {
+        trailX += (mouseX - trailX) * 0.15;
+        trailY += (mouseY - trailY) * 0.15;
+        cursorTrail.style.left = trailX + "px";
+        cursorTrail.style.top = trailY + "px";
+        requestAnimationFrame(animateTrail);
+      }
+      animateTrail();
+
+      // Cursor hover effects
+      const interactiveElements = document.querySelectorAll(
+        "a, button, .card-hover"
+      );
+      interactiveElements.forEach((el) => {
+        el.addEventListener("mouseenter", () => {
+          cursor.style.transform = "translate(-50%, -50%) scale(1.5)";
+          cursor.style.borderColor = "#00d4ff";
+        });
+        el.addEventListener("mouseleave", () => {
+          cursor.style.transform = "translate(-50%, -50%) scale(1)";
+          cursor.style.borderColor = "#00d4ff";
+        });
+      });
+
+      // Smooth scroll for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            });
+          }
+        });
+      });
+
+      // Intersection Observer for animations
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -100px 0px",
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("animate-slide-up");
+          }
+        });
+      }, observerOptions);
+
+      document
+        .querySelectorAll(".card, .card-hover, .card-interactive")
+        .forEach((el) => {
+          observer.observe(el);
+        });
+    </script>
+    <script
+      id="dhws-dataInjector"
+      src="../public/dhws-data-injector.js"
+    ></script>
+  </body>
+</html>

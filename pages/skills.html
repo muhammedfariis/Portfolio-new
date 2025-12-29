@@ -1,0 +1,1452 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Faris Space Portfolio Skills - Interactive skill constellation showcasing MERN Stack expertise with animated proficiency indicators and technical capabilities."
+    />
+    <meta
+      name="keywords"
+      content="MERN Stack Skills, JavaScript, React, Node.js, MongoDB, Web Development Skills, Technical Expertise"
+    />
+    <meta name="author" content="Muhammed Faris" />
+    <title>Skills</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <script
+      type="module"
+      async
+      src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Ffarisspac2591back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.12"
+    ></script>
+    <script
+      type="module"
+      defer
+      src="https://static.rocket.new/rocket-shot.js?v=0.0.2"
+    ></script>
+  </head>
+  <body class="relative overflow-x-hidden">
+    <!-- Cosmic Background with Animated Stars -->
+    <div id="cosmic-background" class="fixed inset-0 z-0 bg-background">
+      <canvas id="stars-canvas" class="absolute inset-0 w-full h-full"></canvas>
+      <div
+        class="absolute inset-0 bg-gradient-to-b from-primary-900/20 via-transparent to-secondary-900/30"
+      ></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header
+      class="fixed top-0 left-0 right-0 z-50 backdrop-cosmic cosmic-border-b"
+    >
+      <nav class="container-custom py-4">
+        <div class="flex items-center justify-between">
+          <!-- Logo -->
+          <a href="homepage.html" class="flex items-center space-x-3 group">
+            <div class="relative">
+              <svg
+                class="w-12 h-12 transition-transform duration-300 group-hover:scale-110"
+                viewBox="0 0 48 48"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="24"
+                  cy="24"
+                  r="22"
+                  stroke="url(#logo-gradient)"
+                  stroke-width="2"
+                  class="animate-pulse-glow"
+                />
+                <path
+                  d="M24 8L28 18H38L30 24L34 34L24 28L14 34L18 24L10 18H20L24 8Z"
+                  fill="url(#logo-gradient)"
+                />
+                <defs>
+                  <linearGradient
+                    id="logo-gradient"
+                    x1="0%"
+                    y1="0%"
+                    x2="100%"
+                    y2="100%"
+                  >
+                    <stop offset="0%" style="stop-color: #00d4ff" />
+                    <stop offset="100%" style="stop-color: #360185" />
+                  </linearGradient>
+                </defs>
+              </svg>
+              <div class="absolute inset-0 cosmic-glow-sm rounded-full"></div>
+            </div>
+            <span
+              class="font-heading text-xl font-bold gradient-text hidden sm:block"
+              >PORTFOLIO</span
+            >
+          </a>
+
+          <!-- Desktop Navigation -->
+          <div class="hidden md:flex items-center space-x-8">
+            <a href="homepage.html" class="link-nav">Home</a>
+            <a href="about.html" class="link-nav">About</a>
+            <a href="skills.html" class="link-nav text-accent">Skills</a>
+            <a href="contact.html" class="btn-primary">Contact</a>
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <button
+            id="mobile-menu-btn"
+            class="md:hidden p-2 text-text-primary hover:text-accent transition-colors"
+            aria-label="Toggle mobile menu"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4 space-y-3">
+          <a href="homepage.html" class="block link-nav py-2">Home</a>
+          <a href="about.html" class="block link-nav py-2">About</a>
+          <a href="skills.html" class="block link-nav text-accent py-2"
+            >Skills</a
+          >
+          <a href="contact.html" class="block link-nav py-2">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="relative z-10 pt-20">
+      <!-- Hero Section -->
+      <section
+        class="section min-h-screen flex items-center relative overflow-hidden"
+      >
+        <div class="container-custom">
+          <div class="text-center space-y-8 animate-slide-up">
+            <div class="space-y-4">
+              <div
+                class="inline-flex items-center space-x-2 badge-accent animate-fade-in"
+              >
+                <span
+                  class="w-2 h-2 bg-accent rounded-full animate-pulse"
+                ></span>
+                <span>Technical Expertise</span>
+              </div>
+              <h1 class="heading-hero gradient-text">
+                Skills
+                <span class="block text-glow-strong">Constellation</span>
+              </h1>
+              <p class="body-large text-text-secondary max-w-3xl mx-auto">
+                Navigate through my technical universe where each skill
+                represents a star in the constellation of modern web
+                development. Interactive proficiency indicators showcase
+                expertise across the MERN stack and beyond.
+              </p>
+            </div>
+
+            <!-- Skill Overview Stats -->
+            <div
+              class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto"
+            >
+              <div class="card text-center space-y-2">
+                <div class="text-3xl font-heading font-bold text-accent">
+                  0-1
+                </div>
+                <div class="text-sm text-text-secondary">Year Experience</div>
+              </div>
+              <div class="card text-center space-y-2">
+                <div class="text-3xl font-heading font-bold text-success">
+                  20+
+                </div>
+                <div class="text-sm text-text-secondary">Technologies</div>
+              </div>
+              <div class="card text-center space-y-2">
+                <div class="text-3xl font-heading font-bold text-warning">
+                  10+
+                </div>
+                <div class="text-sm text-text-secondary">Projects Built</div>
+              </div>
+              <div class="card text-center space-y-2">
+                <div class="text-3xl font-heading font-bold text-primary">
+                  2+
+                </div>
+                <div class="text-sm text-text-secondary">Certifications</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating Skill Orbs -->
+        <div
+          class="absolute top-20 left-10 animate-float hidden lg:block"
+          style="animation-delay: 0.5s"
+        >
+          <div
+            class="w-16 h-16 rounded-full bg-gradient-to-br from-accent-400 to-accent-600 cosmic-glow flex items-center justify-center"
+          >
+            <svg
+              class="w-8 h-8 text-white"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"
+              />
+            </svg>
+          </div>
+        </div>
+        <div
+          class="absolute top-40 right-20 animate-float hidden lg:block"
+          style="animation-delay: 1s"
+        >
+          <div
+            class="w-12 h-12 rounded-full bg-gradient-to-br from-success-400 to-success-600 cosmic-glow flex items-center justify-center"
+          >
+            <svg
+              class="w-6 h-6 text-white"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M17.193 9.555c-1.264-5.58-4.252-7.414-4.573-8.115-.28-.394-.53-.954-.735-1.44-.036.495-.055.685-.523 1.184-.723.566-4.438 3.682-4.74 10.02-.282 5.912 4.27 9.435 4.888 9.884l.07.05A73.49 73.49 0 0111.91 24h.481c.114-1.032.284-2.056.51-3.07.417-.296 4.604-3.254 4.291-11.375z"
+              />
+            </svg>
+          </div>
+        </div>
+        <div
+          class="absolute bottom-32 left-20 animate-float hidden lg:block"
+          style="animation-delay: 1.5s"
+        >
+          <div
+            class="w-14 h-14 rounded-full bg-gradient-to-br from-warning-400 to-warning-600 cosmic-glow flex items-center justify-center"
+          >
+            <svg
+              class="w-7 h-7 text-white"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"
+              />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- MERN Stack Constellation -->
+      <section
+        class="section bg-gradient-to-b from-transparent to-surface-900/30"
+      >
+        <div class="container-custom">
+          <div class="text-center space-y-4 mb-16 animate-slide-up">
+            <h2 class="heading-2 gradient-text">MERN Stack Mastery</h2>
+            <p class="body-large text-text-secondary max-w-2xl mx-auto">
+              Core technologies that power modern web applications
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+            <!-- MongoDB -->
+            <div class="card-interactive group text-center space-y-6">
+              <div class="relative">
+                <div
+                  class="w-24 h-24 mx-auto bg-success/10 rounded-2xl flex items-center justify-center cosmic-glow-sm group-hover:cosmic-glow transition-all duration-300"
+                >
+                  <svg
+                    class="w-16 h-16 text-success"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M17.193 9.555c-1.264-5.58-4.252-7.414-4.573-8.115-.28-.394-.53-.954-.735-1.44-.036.495-.055.685-.523 1.184-.723.566-4.438 3.682-4.74 10.02-.282 5.912 4.27 9.435 4.888 9.884l.07.05A73.49 73.49 0 0111.91 24h.481c.114-1.032.284-2.056.51-3.07.417-.296 4.604-3.254 4.291-11.375z"
+                    />
+                  </svg>
+                </div>
+                <div class="absolute -top-2 -right-2">
+                  <span class="badge-success">Expert</span>
+                </div>
+              </div>
+              <div class="space-y-3">
+                <h3 class="heading-4 text-text-primary">MongoDB</h3>
+                <p class="body-small text-text-secondary">
+                  NoSQL database design, aggregation pipelines, and performance
+                  optimization
+                </p>
+                <div class="space-y-2">
+                  <div class="flex justify-between text-sm">
+                    <span class="text-text-secondary">Proficiency</span>
+                    <span class="text-success">95%</span>
+                  </div>
+                  <div class="w-full bg-surface-800 rounded-full h-2">
+                    <div
+                      class="bg-gradient-to-r from-success-400 to-success-600 h-2 rounded-full"
+                      style="width: 95%"
+                    ></div>
+                  </div>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  <span class="badge-primary">Aggregation</span>
+                  <span class="badge-primary">Indexing</span>
+                  <span class="badge-primary">Atlas</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Express.js -->
+            <div class="card-interactive group text-center space-y-6">
+              <div class="relative">
+                <div
+                  class="w-24 h-24 mx-auto bg-text-secondary/10 rounded-2xl flex items-center justify-center cosmic-glow-sm group-hover:cosmic-glow transition-all duration-300"
+                >
+                  <svg
+                    class="w-16 h-16 text-text-secondary"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M24 18.588a1.529 1.529 0 01-1.895-.72l-3.45-4.771-.5-.667-4.003 5.444a1.466 1.466 0 01-1.802.708l5.158-6.92-4.798-6.251a1.595 1.595 0 011.9.666l3.576 4.83 3.596-4.81a1.435 1.435 0 011.788-.668L21.708 7.9l-2.522 3.283a.666.666 0 000 .994l4.804 6.412zM.002 11.576l.42-2.075c1.154-4.103 5.858-5.81 9.094-3.27 1.895 1.489 2.368 3.597 2.275 5.973H1.116C.943 16.447 4.005 19.009 7.92 17.7a4.078 4.078 0 002.582-2.876c.207-.666.548-.78 1.174-.588a5.417 5.417 0 01-2.589 3.957 6.272 6.272 0 01-7.306-.933 6.575 6.575 0 01-1.64-3.858c0-.235-.08-.455-.134-.666A88.33 88.33 0 010 11.577zm1.127-.286h9.654c-.06-3.076-2.001-5.258-4.59-5.278-2.882-.04-4.944 2.094-5.071 5.264z"
+                    />
+                  </svg>
+                </div>
+                <div class="absolute -top-2 -right-2">
+                  <span class="badge-success">Expert</span>
+                </div>
+              </div>
+              <div class="space-y-3">
+                <h3 class="heading-4 text-text-primary">Express.js</h3>
+                <p class="body-small text-text-secondary">
+                  RESTful APIs, middleware architecture, and server-side
+                  optimization
+                </p>
+                <div class="space-y-2">
+                  <div class="flex justify-between text-sm">
+                    <span class="text-text-secondary">Proficiency</span>
+                    <span class="text-success">92%</span>
+                  </div>
+                  <div class="w-full bg-surface-800 rounded-full h-2">
+                    <div
+                      class="bg-gradient-to-r from-success-400 to-success-600 h-2 rounded-full"
+                      style="width: 92%"
+                    ></div>
+                  </div>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  <span class="badge-primary">REST API</span>
+                  <span class="badge-primary">Middleware</span>
+                  <span class="badge-primary">JWT</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- React -->
+            <div class="card-interactive group text-center space-y-6">
+              <div class="relative">
+                <div
+                  class="w-24 h-24 mx-auto bg-accent/10 rounded-2xl flex items-center justify-center cosmic-glow-sm group-hover:cosmic-glow transition-all duration-300"
+                >
+                  <svg
+                    class="w-16 h-16 text-accent"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"
+                    />
+                  </svg>
+                </div>
+                <div class="absolute -top-2 -right-2">
+                  <span class="badge-success">Expert</span>
+                </div>
+              </div>
+              <div class="space-y-3">
+                <h3 class="heading-4 text-text-primary">React</h3>
+                <p class="body-small text-text-secondary">
+                  Component architecture, hooks, state management, and
+                  performance optimization
+                </p>
+                <div class="space-y-2">
+                  <div class="flex justify-between text-sm">
+                    <span class="text-text-secondary">Proficiency</span>
+                    <span class="text-success">98%</span>
+                  </div>
+                  <div class="w-full bg-surface-800 rounded-full h-2">
+                    <div
+                      class="bg-gradient-to-r from-success-400 to-success-600 h-2 rounded-full"
+                      style="width: 98%"
+                    ></div>
+                  </div>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  <span class="badge-primary">Hooks</span>
+                  <span class="badge-primary">Redux</span>
+                  <span class="badge-primary">Context</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Node.js -->
+            <div class="card-interactive group text-center space-y-6">
+              <div class="relative">
+                <div
+                  class="w-24 h-24 mx-auto bg-success/10 rounded-2xl flex items-center justify-center cosmic-glow-sm group-hover:cosmic-glow transition-all duration-300"
+                >
+                  <svg
+                    class="w-16 h-16 text-success"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M11.998,24c-0.321,0-0.641-0.084-0.922-0.247l-2.936-1.737c-0.438-0.245-0.224-0.332-0.08-0.383 c0.585-0.203,0.703-0.25,1.328-0.604c0.065-0.037,0.151-0.023,0.218,0.017l2.256,1.339c0.082,0.045,0.197,0.045,0.272,0l8.795-5.076 c0.082-0.047,0.134-0.141,0.134-0.238V6.921c0-0.099-0.053-0.192-0.137-0.242l-8.791-5.072c-0.081-0.047-0.189-0.047-0.271,0 L3.075,6.68C2.99,6.729,2.936,6.825,2.936,6.921v10.15c0,0.097,0.054,0.189,0.139,0.235l2.409,1.392 c1.307,0.654,2.108-0.116,2.108-0.89V7.787c0-0.142,0.114-0.253,0.256-0.253h1.115c0.139,0,0.255,0.112,0.255,0.253v10.021 c0,1.745-0.95,2.745-2.604,2.745c-0.508,0-0.909,0-2.026-0.551L2.28,18.675c-0.57-0.329-0.922-0.945-0.922-1.604V6.921 c0-0.659,0.353-1.275,0.922-1.603l8.795-5.082c0.557-0.315,1.296-0.315,1.848,0l8.794,5.082c0.57,0.329,0.924,0.944,0.924,1.603 v10.15c0,0.659-0.354,1.273-0.924,1.604l-8.794,5.078C12.643,23.916,12.324,24,11.998,24z M19.099,13.993 c0-1.9-1.284-2.406-3.987-2.763c-2.731-0.361-3.009-0.548-3.009-1.187c0-0.528,0.235-1.233,2.258-1.233 c1.807,0,2.473,0.389,2.747,1.607c0.024,0.115,0.129,0.199,0.247,0.199h1.141c0.071,0,0.138-0.031,0.186-0.081 c0.048-0.054,0.074-0.123,0.067-0.196c-0.177-2.098-1.571-3.076-4.388-3.076c-2.508,0-4.004,1.058-4.004,2.833 c0,1.925,1.488,2.457,3.895,2.695c2.88,0.282,3.103,0.703,3.103,1.269c0,0.983-0.789,1.402-2.642,1.402 c-2.327,0-2.839-0.584-3.011-1.742c-0.02-0.124-0.126-0.215-0.253-0.215h-1.137c-0.141,0-0.254,0.112-0.254,0.253 c0,1.482,0.806,3.248,4.655,3.248C17.501,17.007,19.099,15.91,19.099,13.993z"
+                    />
+                  </svg>
+                </div>
+                <div class="absolute -top-2 -right-2">
+                  <span class="badge-success">Expert</span>
+                </div>
+              </div>
+              <div class="space-y-3">
+                <h3 class="heading-4 text-text-primary">Node.js</h3>
+                <p class="body-small text-text-secondary">
+                  Server-side JavaScript, async programming, and scalable
+                  backend solutions
+                </p>
+                <div class="space-y-2">
+                  <div class="flex justify-between text-sm">
+                    <span class="text-text-secondary">Proficiency</span>
+                    <span class="text-success">90%</span>
+                  </div>
+                  <div class="w-full bg-surface-800 rounded-full h-2">
+                    <div
+                      class="bg-gradient-to-r from-success-400 to-success-600 h-2 rounded-full"
+                      style="width: 90%"
+                    ></div>
+                  </div>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  <span class="badge-primary">NPM</span>
+                  <span class="badge-primary">Async/Await</span>
+                  <span class="badge-primary">Streams</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skill Radar Chart -->
+      <section class="section">
+        <div class="container-custom">
+          <div class="text-center space-y-4 mb-16 animate-slide-up">
+            <h2 class="heading-2 gradient-text">Technical Proficiency Radar</h2>
+            <p class="body-large text-text-secondary max-w-2xl mx-auto">
+              Comprehensive overview of technical capabilities across different
+              domains
+            </p>
+          </div>
+
+          <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <!-- Radar Chart Placeholder -->
+            <div class="relative">
+              <div class="card p-8">
+                <div
+                  class="relative w-full h-96 flex items-center justify-center"
+                >
+                  <!-- SVG Radar Chart -->
+                  <svg
+                    class="w-full h-full"
+                    viewBox="0 0 400 400"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <!-- Grid Lines -->
+                    <g
+                      stroke="rgba(0, 212, 255, 0.2)"
+                      stroke-width="1"
+                      fill="none"
+                    >
+                      <circle cx="200" cy="200" r="160" />
+                      <circle cx="200" cy="200" r="120" />
+                      <circle cx="200" cy="200" r="80" />
+                      <circle cx="200" cy="200" r="40" />
+                      <line x1="200" y1="40" x2="200" y2="360" />
+                      <line x1="40" y1="200" x2="360" y2="200" />
+                      <line x1="86.86" y1="86.86" x2="313.14" y2="313.14" />
+                      <line x1="313.14" y1="86.86" x2="86.86" y2="313.14" />
+                    </g>
+
+                    <!-- Data Polygon -->
+                    <polygon
+                      points="200,56 312,120 336,200 280,280 120,280 64,200 136,120"
+                      fill="rgba(0, 212, 255, 0.2)"
+                      stroke="#00d4ff"
+                      stroke-width="2"
+                    />
+
+                    <!-- Data Points -->
+                    <circle
+                      cx="200"
+                      cy="56"
+                      r="4"
+                      fill="#00d4ff"
+                      class="animate-pulse-glow"
+                    />
+                    <circle
+                      cx="312"
+                      cy="120"
+                      r="4"
+                      fill="#00d4ff"
+                      class="animate-pulse-glow"
+                    />
+                    <circle
+                      cx="336"
+                      cy="200"
+                      r="4"
+                      fill="#00d4ff"
+                      class="animate-pulse-glow"
+                    />
+                    <circle
+                      cx="280"
+                      cy="280"
+                      r="4"
+                      fill="#00d4ff"
+                      class="animate-pulse-glow"
+                    />
+                    <circle
+                      cx="120"
+                      cy="280"
+                      r="4"
+                      fill="#00d4ff"
+                      class="animate-pulse-glow"
+                    />
+                    <circle
+                      cx="64"
+                      cy="200"
+                      r="4"
+                      fill="#00d4ff"
+                      class="animate-pulse-glow"
+                    />
+                    <circle
+                      cx="136"
+                      cy="120"
+                      r="4"
+                      fill="#00d4ff"
+                      class="animate-pulse-glow"
+                    />
+
+                    <!-- Labels -->
+                    <text
+                      x="200"
+                      y="30"
+                      text-anchor="middle"
+                      fill="#ffffff"
+                      font-size="12"
+                      font-weight="500"
+                    >
+                      Frontend
+                    </text>
+                    <text
+                      x="330"
+                      y="125"
+                      text-anchor="start"
+                      fill="#ffffff"
+                      font-size="12"
+                      font-weight="500"
+                    >
+                      Backend
+                    </text>
+                    <text
+                      x="350"
+                      y="205"
+                      text-anchor="start"
+                      fill="#ffffff"
+                      font-size="12"
+                      font-weight="500"
+                    >
+                      Database
+                    </text>
+                    <text
+                      x="290"
+                      y="300"
+                      text-anchor="middle"
+                      fill="#ffffff"
+                      font-size="12"
+                      font-weight="500"
+                    >
+                      DevOps
+                    </text>
+                    <text
+                      x="110"
+                      y="300"
+                      text-anchor="middle"
+                      fill="#ffffff"
+                      font-size="12"
+                      font-weight="500"
+                    >
+                      Testing
+                    </text>
+                    <text
+                      x="50"
+                      y="205"
+                      text-anchor="end"
+                      fill="#ffffff"
+                      font-size="12"
+                      font-weight="500"
+                    >
+                      Design
+                    </text>
+                    <text
+                      x="125"
+                      y="125"
+                      text-anchor="end"
+                      fill="#ffffff"
+                      font-size="12"
+                      font-weight="500"
+                    >
+                      Mobile
+                    </text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <!-- Skill Breakdown -->
+            <div class="space-y-6">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="font-heading text-lg font-semibold text-text-primary"
+                    >Backend Development</span
+                  >
+                  <span class="text-accent font-bold">95%</span>
+                </div>
+                <div class="w-full bg-surface-800 rounded-full h-3">
+                  <div
+                    class="bg-gradient-to-r from-accent-400 to-accent-600 h-3 rounded-full cosmic-glow-sm"
+                    style="width: 95%"
+                  ></div>
+                </div>
+              </div>
+
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="font-heading text-lg font-semibold text-text-primary"
+                    >Frontend Development</span
+                  >
+                  <span class="text-success font-bold">90%</span>
+                </div>
+                <div class="w-full bg-surface-800 rounded-full h-3">
+                  <div
+                    class="bg-gradient-to-r from-success-400 to-success-600 h-3 rounded-full cosmic-glow-sm"
+                    style="width: 90%"
+                  ></div>
+                </div>
+              </div>
+
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="font-heading text-lg font-semibold text-text-primary"
+                    >Database Management</span
+                  >
+                  <span class="text-warning font-bold">88%</span>
+                </div>
+                <div class="w-full bg-surface-800 rounded-full h-3">
+                  <div
+                    class="bg-gradient-to-r from-warning-400 to-warning-600 h-3 rounded-full cosmic-glow-sm"
+                    style="width: 88%"
+                  ></div>
+                </div>
+              </div>
+
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="font-heading text-lg font-semibold text-text-primary"
+                    >UI/UX Design</span
+                  >
+                  <span class="text-primary font-bold">75%</span>
+                </div>
+                <div class="w-full bg-surface-800 rounded-full h-3">
+                  <div
+                    class="bg-gradient-to-r from-primary-400 to-primary-600 h-3 rounded-full cosmic-glow-sm"
+                    style="width: 75%"
+                  ></div>
+                </div>
+              </div>
+
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="font-heading text-lg font-semibold text-text-primary"
+                    >Testing & Quality</span
+                  >
+                  <span class="text-error font-bold">80%</span>
+                </div>
+                <div class="w-full bg-surface-800 rounded-full h-3">
+                  <div
+                    class="bg-gradient-to-r from-error-400 to-error-600 h-3 rounded-full cosmic-glow-sm"
+                    style="width: 80%"
+                  ></div>
+                </div>
+              </div>
+
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="font-heading text-lg font-semibold text-text-primary"
+                    >DevOps & Deployment</span
+                  >
+                  <span class="text-accent font-bold">70%</span>
+                </div>
+                <div class="w-full bg-surface-800 rounded-full h-3">
+                  <div
+                    class="bg-gradient-to-r from-accent-400 to-accent-600 h-3 rounded-full cosmic-glow-sm"
+                    style="width: 70%"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Additional Technologies -->
+      <section
+        class="section bg-gradient-to-b from-transparent to-surface-900/30"
+      >
+        <div class="container-custom">
+          <div class="text-center space-y-4 mb-16 animate-slide-up">
+            <h2 class="heading-2 gradient-text">Extended Tech Universe</h2>
+            <p class="body-large text-text-secondary max-w-2xl mx-auto">
+              Additional technologies and tools in my development arsenal
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Frontend Technologies -->
+            <div class="card space-y-6">
+              <div class="flex items-center space-x-3">
+                <div
+                  class="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center"
+                >
+                  <svg
+                    class="w-8 h-8 text-accent"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                    />
+                  </svg>
+                </div>
+                <h3 class="heading-4 text-text-primary">Frontend</h3>
+              </div>
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span class="text-text-secondary"
+                    >HTML5 && CSS3 && JavaScript ES6+</span
+                  >
+                  <span class="badge-success">Expert</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-text-secondary">React.js</span>
+                  <span class="badge-success">Expert</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-text-secondary">TypeScript</span>
+                  <span class="badge-accent">Advanced</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-text-secondary">Tailwind CSS</span>
+                  <span class="badge-success">Expert</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-text-secondary">Next.js</span>
+                  <span class="badge-accent">Advanced</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Backend Technologies -->
+            <div class="card space-y-6">
+              <div class="flex items-center space-x-3">
+                <div
+                  class="w-12 h-12 bg-success/10 rounded-lg flex items-center justify-center"
+                >
+                  <svg
+                    class="w-8 h-8 text-success"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"
+                    />
+                  </svg>
+                </div>
+                <h3 class="heading-4 text-text-primary">Backend</h3>
+              </div>
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span class="text-text-secondary">Node.js</span>
+                  <span class="badge-success">Expert</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-text-secondary">Express.js</span>
+                  <span class="badge-success">Expert</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-text-secondary">Socket.io</span>
+                  <span class="badge-accent">Advanced</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-text-secondary">JWT</span>
+                  <span class="badge-success">Expert</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-text-secondary">REST APIs</span>
+                  <span class="badge-success">Expert</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tools & DevOps -->
+            <div class="card space-y-6">
+              <div class="flex items-center space-x-3">
+                <div
+                  class="w-12 h-12 bg-warning/10 rounded-lg flex items-center justify-center"
+                >
+                  <svg
+                    class="w-8 h-8 text-warning"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"
+                    />
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+                    />
+                  </svg>
+                </div>
+                <h3 class="heading-4 text-text-primary">Tools & DevOps</h3>
+              </div>
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span class="text-text-secondary">Git && GitHub</span>
+                  <span class="badge-success">Expert</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-text-secondary">Docker</span>
+                  <span class="badge-primary">Intermediate</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-text-secondary">AWS</span>
+                  <span class="badge-primary">Intermediate</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-text-secondary">VS CODE</span>
+                  <span class="badge-success">Expert</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-text-secondary">POST MAN</span>
+                  <span class="badge-accent">Advanced</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Learning Roadmap -->
+      <section class="section">
+        <div class="container-custom">
+          <div class="text-center space-y-4 mb-16 animate-slide-up">
+            <h2 class="heading-2 gradient-text">Learning Trajectory</h2>
+            <p class="body-large text-text-secondary max-w-2xl mx-auto">
+              Continuous evolution in the ever-expanding universe of technology
+            </p>
+          </div>
+
+          <div class="max-w-4xl mx-auto">
+            <div class="relative">
+              <!-- Timeline Line -->
+              <div
+                class="absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-gradient-to-b from-accent via-primary to-success rounded-full"
+              ></div>
+
+              <!-- Timeline Items -->
+              <div class="space-y-12">
+                <!-- Current Focus -->
+                <div class="relative flex items-center">
+                  <div class="flex-1 text-right pr-8">
+                    <div class="card">
+                      <div class="flex items-center justify-between mb-3">
+                        <span class="badge-accent">Current</span>
+                        <span class="text-sm text-text-secondary">2025</span>
+                      </div>
+                      <h3 class="heading-4 text-text-primary mb-2">
+                        Advanced React Patterns
+                      </h3>
+                      <p class="body-small text-text-secondary">
+                        Mastering compound components, render props, and
+                        advanced hooks patterns for scalable applications.
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    class="absolute left-1/2 transform -translate-x-1/2 w-6 h-6 bg-accent rounded-full cosmic-glow border-4 border-background"
+                  ></div>
+                  <div class="flex-1 pl-8"></div>
+                </div>
+
+                <!-- Next Quarter -->
+                <div class="relative flex items-center">
+                  <div class="flex-1 pr-8"></div>
+                  <div
+                    class="absolute left-1/2 transform -translate-x-1/2 w-6 h-6 bg-primary rounded-full cosmic-glow border-4 border-background"
+                  ></div>
+                  <div class="flex-1 pl-8">
+                    <div class="card">
+                      <div class="flex items-center justify-between mb-3">
+                        <span class="badge-primary">Next</span>
+                        <span class="text-sm text-text-secondary">2026</span>
+                      </div>
+                      <h3 class="heading-4 text-text-primary mb-2">
+                        Cloud Architecture
+                      </h3>
+                      <p class="body-small text-text-secondary">
+                        Deep dive into AWS services, serverless architecture,
+                        and microservices deployment strategies.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Future Goals -->
+                <div class="relative flex items-center">
+                  <div class="flex-1 text-right pr-8">
+                    <div class="card">
+                      <div class="flex items-center justify-between mb-3">
+                        <span class="badge-success">Future</span>
+                        <span class="text-sm text-text-secondary">2026</span>
+                      </div>
+                      <h3 class="heading-4 text-text-primary mb-2">
+                        AI Integration
+                      </h3>
+                      <p class="body-small text-text-secondary">
+                        Exploring machine learning integration in web
+                        applications and AI-powered development tools.
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    class="absolute left-1/2 transform -translate-x-1/2 w-6 h-6 bg-success rounded-full cosmic-glow border-4 border-background"
+                  ></div>
+                  <div class="flex-1 pl-8"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications -->
+      <section
+        class="section bg-gradient-to-b from-transparent to-surface-900/30"
+      >
+        <div class="container-custom">
+          <div class="text-center space-y-4 mb-16 animate-slide-up">
+            <h2 class="heading-2 gradient-text">Achievement Badges</h2>
+            <p class="body-large text-text-secondary max-w-2xl mx-auto">
+              Certified expertise and continuous learning milestones
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Certification 1 -->
+            <div class="card-hover text-center space-y-4">
+              <div
+                class="w-20 h-20 mx-auto bg-gradient-to-br from-accent-400 to-accent-600 rounded-2xl flex items-center justify-center cosmic-glow"
+              >
+                <svg
+                  class="w-12 h-12 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"
+                  />
+                </svg>
+              </div>
+              <div class="space-y-2">
+                <h3
+                  class="font-heading text-lg font-semibold text-text-primary"
+                >
+                  React Developer
+                </h3>
+                <p class="body-small text-text-secondary">
+                  Level X-Technologies
+                </p>
+                <span class="badge-primary">2025</span>
+              </div>
+            </div>
+
+            <!-- Certification 2 -->
+            <div class="card-hover text-center space-y-4">
+              <div
+                class="w-20 h-20 mx-auto bg-gradient-to-br from-success-400 to-success-600 rounded-2xl flex items-center justify-center cosmic-glow"
+              >
+                <svg
+                  class="w-12 h-12 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"
+                  />
+                </svg>
+              </div>
+              <div class="space-y-2">
+                <h3
+                  class="font-heading text-lg font-semibold text-text-primary"
+                >
+                  Node.js Developer
+                </h3>
+                <p class="body-small text-text-secondary">
+                  Level X-Technologies
+                </p>
+                <span class="badge-success">2025</span>
+              </div>
+            </div>
+
+            <!-- Certification 3 -->
+            <div class="card-hover text-center space-y-4">
+              <div
+                class="w-20 h-20 mx-auto bg-gradient-to-br from-warning-400 to-warning-600 rounded-2xl flex items-center justify-center cosmic-glow"
+              >
+                <svg
+                  class="w-12 h-12 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"
+                  />
+                </svg>
+              </div>
+              <div class="space-y-2">
+                <h3
+                  class="font-heading text-lg font-semibold text-text-primary"
+                >
+                  MongoDB Associate
+                </h3>
+                <p class="body-small text-text-secondary">
+                  Level X-Technologies
+                </p>
+                <span class="badge-success">2025</span>
+              </div>
+            </div>
+
+            <!-- Certification 4 -->
+            <div class="card-hover text-center space-y-4">
+              <div
+                class="w-20 h-20 mx-auto bg-gradient-to-br from-primary-400 to-primary-600 rounded-2xl flex items-center justify-center cosmic-glow"
+              >
+                <svg
+                  class="w-12 h-12 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"
+                  />
+                </svg>
+              </div>
+              <div class="space-y-2">
+                <h3
+                  class="font-heading text-lg font-semibold text-text-primary"
+                >
+                  AWS Cloud Practitioner
+                </h3>
+                <p class="body-small text-text-secondary">
+                  Amazon Web Services
+                </p>
+                <span class="badge-primary">2025</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call to Action -->
+      <section class="section bg-gradient-cosmic relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+          <div
+            class="absolute top-0 left-0 w-96 h-96 bg-accent rounded-full blur-3xl"
+          ></div>
+          <div
+            class="absolute bottom-0 right-0 w-96 h-96 bg-primary rounded-full blur-3xl"
+          ></div>
+        </div>
+        <div class="container-custom relative z-10">
+          <div class="max-w-3xl mx-auto text-center space-y-8">
+            <h2 class="heading-2 text-white">
+              Ready to Build Something Amazing?
+            </h2>
+            <p class="body-large text-white/80">
+              Let's combine these skills to create innovative solutions that
+              push the boundaries of what's possible in web development.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+              <a href="https://github.com/muhammedfaris" class="btn-accent">
+                View My Projects
+              </a>
+              <a
+                href="contact.html"
+                class="btn-ghost bg-white/10 hover:bg-white/20"
+              >
+                Let's Collaborate
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 bg-surface-900 cosmic-border-t">
+      <div class="container-custom py-12">
+        <div class="grid md:grid-cols-3 gap-8 mb-8">
+          <!-- Brand -->
+          <div class="space-y-4">
+            <div class="flex items-center space-x-3">
+              <svg
+                class="w-10 h-10"
+                viewBox="0 0 48 48"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="24"
+                  cy="24"
+                  r="22"
+                  stroke="url(#footer-gradient)"
+                  stroke-width="2"
+                />
+                <path
+                  d="M24 8L28 18H38L30 24L34 34L24 28L14 34L18 24L10 18H20L24 8Z"
+                  fill="url(#footer-gradient)"
+                />
+                <defs>
+                  <linearGradient
+                    id="footer-gradient"
+                    x1="0%"
+                    y1="0%"
+                    x2="100%"
+                    y2="100%"
+                  >
+                    <stop offset="0%" style="stop-color: #00d4ff" />
+                    <stop offset="100%" style="stop-color: #360185" />
+                  </linearGradient>
+                </defs>
+              </svg>
+              <span class="font-heading text-xl font-bold gradient-text"
+                >PORTFOLIO</span
+              >
+            </div>
+            <p class="body-small text-text-secondary">
+              Building tomorrow's web experiences today with creativity and
+              technical excellence.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="space-y-4">
+            <h3 class="font-heading text-lg font-semibold text-text-primary">
+              Quick Links
+            </h3>
+            <nav class="flex flex-col space-y-2">
+              <a href="homepage.html" class="link-nav text-sm">Home</a>
+              <a href="about.html" class="link-nav text-sm">About Me</a>
+              
+              
+              <a href="contact.html" class="link-nav text-sm">Contact</a>
+            </nav>
+          </div>
+
+          <!-- Connect -->
+          <div class="space-y-4">
+            <h3 class="font-heading text-lg font-semibold text-text-primary">
+              Connect
+            </h3>
+            <div class="flex space-x-4">
+              <a
+                href="https://github.com/muhammedfariis"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-text-secondary hover:text-accent transition-colors"
+                aria-label="GitHub"
+              >
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://linkedin.com/in/muhammedfaris"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-text-secondary hover:text-accent transition-colors"
+                aria-label="LinkedIn"
+              >
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://www.instagram.com/faaris.in/?__pwa=1"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-text-secondary hover:text-accent transition-colors"
+                aria-label="Instagram"
+              >
+                <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 27">
+                  <path
+                    d="M7 2C4.243 2 2 4.243 2 7v10c0 2.757 2.243 5 5 5h10c2.757 0 5-2.243 5-5V7c0-2.757-2.243-5-5-5H7zm10 2a3 3 0 013 3v10a3 3 0 01-3 3H7a3 3 0 01-3-3V7a3 3 0 013-3h10zm-5 3.5A5.5 5.5 0 1017.5 13 5.507 5.507 0 0012 7.5zm0 9A3.5 3.5 0 1115.5 13 3.504 3.504 0 0112 16.5zM18 6.2a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="divider mb-8"></div>
+
+        <div
+          class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0"
+        >
+          <p class="body-small text-text-secondary">
+            © 2025 Muhammed Faris. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Custom Cursor -->
+    <div
+      id="custom-cursor"
+      class="fixed w-6 h-6 border-2 border-accent rounded-full pointer-events-none z-50 transition-transform duration-100 hidden lg:block"
+      style="transform: translate(-50%, -50%)"
+    ></div>
+    <div
+      id="cursor-trail"
+      class="fixed w-2 h-2 bg-accent rounded-full pointer-events-none z-50 opacity-50 hidden lg:block"
+      style="transform: translate(-50%, -50%)"
+    ></div>
+
+    <script>
+      // Mobile Menu Toggle
+      const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      mobileMenuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      // Cosmic Background Animation
+      const canvas = document.getElementById("stars-canvas");
+      const ctx = canvas.getContext("2d");
+      let stars = [];
+      let animationId;
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        initStars();
+      }
+
+      function initStars() {
+        stars = [];
+        const numStars = Math.floor((canvas.width * canvas.height) / 8000);
+        for (let i = 0; i < numStars; i++) {
+          stars.push({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height,
+            radius: Math.random() * 1.5,
+            opacity: Math.random(),
+            speed: Math.random() * 0.5 + 0.1,
+          });
+        }
+      }
+
+      function drawStars() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        stars.forEach((star) => {
+          ctx.beginPath();
+          ctx.arc(star.x, star.y, star.radius, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(0, 212, 255, ${star.opacity})`;
+          ctx.fill();
+
+          // Twinkle effect
+          star.opacity += (Math.random() - 0.5) * 0.02;
+          star.opacity = Math.max(0.1, Math.min(1, star.opacity));
+
+          // Slow drift
+          star.y += star.speed;
+          if (star.y > canvas.height) {
+            star.y = 0;
+            star.x = Math.random() * canvas.width;
+          }
+        });
+        animationId = requestAnimationFrame(drawStars);
+      }
+
+      window.addEventListener("resize", resizeCanvas);
+      resizeCanvas();
+      drawStars();
+
+      // Custom Cursor
+      const cursor = document.getElementById("custom-cursor");
+      const cursorTrail = document.getElementById("cursor-trail");
+      let mouseX = 0,
+        mouseY = 0;
+      let trailX = 0,
+        trailY = 0;
+
+      document.addEventListener("mousemove", (e) => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+        cursor.style.left = mouseX + "px";
+        cursor.style.top = mouseY + "px";
+      });
+
+      function animateTrail() {
+        trailX += (mouseX - trailX) * 0.15;
+        trailY += (mouseY - trailY) * 0.15;
+        cursorTrail.style.left = trailX + "px";
+        cursorTrail.style.top = trailY + "px";
+        requestAnimationFrame(animateTrail);
+      }
+      animateTrail();
+
+      // Cursor hover effects
+      const interactiveElements = document.querySelectorAll(
+        "a, button, .card-hover, .card-interactive"
+      );
+      interactiveElements.forEach((el) => {
+        el.addEventListener("mouseenter", () => {
+          cursor.style.transform = "translate(-50%, -50%) scale(1.5)";
+          cursor.style.borderColor = "#00d4ff";
+        });
+        el.addEventListener("mouseleave", () => {
+          cursor.style.transform = "translate(-50%, -50%) scale(1)";
+          cursor.style.borderColor = "#00d4ff";
+        });
+      });
+
+      // Smooth scroll for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            });
+          }
+        });
+      });
+
+      // Intersection Observer for animations
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -100px 0px",
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("animate-slide-up");
+          }
+        });
+      }, observerOptions);
+
+      document
+        .querySelectorAll(".card, .card-hover, .card-interactive")
+        .forEach((el) => {
+          observer.observe(el);
+        });
+
+      // Skill Progress Animation
+      const skillBars = document.querySelectorAll('[style*="width:"]');
+      const skillObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const bar = entry.target;
+              const width = bar.style.width;
+              bar.style.width = "0%";
+              setTimeout(() => {
+                bar.style.transition = "width 2s ease-out";
+                bar.style.width = width;
+              }, 200);
+            }
+          });
+        },
+        { threshold: 0.5 }
+      );
+
+      skillBars.forEach((bar) => {
+        skillObserver.observe(bar);
+      });
+    </script>
+    <script
+      id="dhws-dataInjector"
+      src="../public/dhws-data-injector.js"
+    ></script>
+  </body>
+</html>

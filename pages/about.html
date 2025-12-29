@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="About Muhammed Faris - MERN Stack Developer's journey from beginner to cosmic code navigator. Discover the story behind Faris Space Portfolio."
+    />
+    <meta
+      name="keywords"
+      content="About Muhammed Faris, MERN Stack Developer Journey, Web Developer Story, Portfolio About Page"
+    />
+    <meta name="author" content="Muhammed Faris" />
+    <title>AboutMe</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <script
+      type="module"
+      async
+      src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Ffarisspac2591back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.12"
+    ></script>
+    <script
+      type="module"
+      defer
+      src="https://static.rocket.new/rocket-shot.js?v=0.0.2"
+    ></script>
+  </head>
+  <body class="relative overflow-x-hidden">
+    <!-- Cosmic Background with Animated Stars -->
+    <div id="cosmic-background" class="fixed inset-0 z-0 bg-background">
+      <canvas id="stars-canvas" class="absolute inset-0 w-full h-full"></canvas>
+      <div
+        class="absolute inset-0 bg-gradient-to-b from-primary-900/20 via-transparent to-secondary-900/30"
+      ></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header
+      class="fixed top-0 left-0 right-0 z-50 backdrop-cosmic cosmic-border-b"
+    >
+      <nav class="container-custom py-4">
+        <div class="flex items-center justify-between">
+          <!-- Logo -->
+          <a href="homepage.html" class="flex items-center space-x-3 group">
+            <div class="relative">
+              <svg
+                class="w-12 h-12 transition-transform duration-300 group-hover:scale-110"
+                viewBox="0 0 48 48"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="24"
+                  cy="24"
+                  r="22"
+                  stroke="url(#logo-gradient)"
+                  stroke-width="2"
+                  class="animate-pulse-glow"
+                />
+                <path
+                  d="M24 8L28 18H38L30 24L34 34L24 28L14 34L18 24L10 18H20L24 8Z"
+                  fill="url(#logo-gradient)"
+                />
+                <defs>
+                  <linearGradient
+                    id="logo-gradient"
+                    x1="0%"
+                    y1="0%"
+                    x2="100%"
+                    y2="100%"
+                  >
+                    <stop offset="0%" style="stop-color: #00d4ff" />
+                    <stop offset="100%" style="stop-color: #360185" />
+                  </linearGradient>
+                </defs>
+              </svg>
+              <div class="absolute inset-0 cosmic-glow-sm rounded-full"></div>
+            </div>
+            <span
+              class="font-heading text-xl font-bold gradient-text hidden sm:block"
+              >PORTFOLIO</span
+            >
+          </a>
+
+          <!-- Desktop Navigation -->
+          <div class="hidden md:flex items-center space-x-8">
+            <a href="homepage.html" class="link-nav">Home</a>
+            <a href="about.html" class="link-nav text-accent">About</a>
+            <a href="skills.html" class="link-nav">Skills</a>
+            <a href="contact.html" class="btn-primary">Contact</a>
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <button
+            id="mobile-menu-btn"
+            class="md:hidden p-2 text-text-primary hover:text-accent transition-colors"
+            aria-label="Toggle mobile menu"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4 space-y-3">
+          <a href="homepage.html" class="block link-nav py-2">Home</a>
+          <a href="about.html" class="block link-nav text-accent py-2">About</a>
+          <a href="skills.html" class="block link-nav py-2">Skills</a>
+          <a href="contact.html" class="block link-nav py-2">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="relative z-10 pt-20">
+      <!-- Hero Section -->
+      <section
+        class="section min-h-screen flex items-center relative overflow-hidden"
+      >
+        <div class="container-custom">
+          <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <!-- Hero Content -->
+            <div class="space-y-8 animate-slide-up">
+              <div class="space-y-6">
+                <div
+                  class="inline-flex items-center space-x-2 badge-accent animate-fade-in"
+                >
+                  <span
+                    class="w-2 h-2 bg-accent rounded-full animate-pulse"
+                  ></span>
+                  <span>Mission Control Active</span>
+                </div>
+                <h1 class="heading-hero gradient-text">
+                  The Journey of a
+                  <span class="block text-glow-strong">Cosmic Navigator</span>
+                </h1>
+                <p class="body-large text-text-secondary max-w-xl">
+                  From curious beginner to MERN Stack developer, this is the
+                  story of how I transformed my passion for technology into a
+                  mission to craft extraordinary digital experiences across the
+                  vast universe of code.
+                </p>
+              </div>
+
+            
+              <!-- CTA Buttons -->
+              <div class="flex flex-wrap gap-4">
+                <a href="contact.html" class="btn-primary group">
+                  <span>Start a Mission</span>
+                  <svg
+                    class="w-5 h-5 ml-2 transition-transform group-hover:translate-x-1"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M13 7l5 5m0 0l-5 5m5-5H6"
+                    />
+                  </svg>
+                </a>
+                <a
+                  href="/public/Muhammed_Faris_resume.pdf"
+                  download="Muhammed_Faris_resume.pdf"
+                  class="btn-secondary group"
+                >
+                  <span>Download Resume</span>
+                  <svg
+                    class="w-5 h-5 ml-2 transition-transform group-hover:scale-110"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Professional Photo -->
+            <div class="relative lg:block hidden">
+              <div class="relative w-full h-[600px] animate-float">
+                <div class="relative w-96 h-96 mx-auto">
+                  <img
+                    src="/public/photo.jpeg"
+                    alt="Professional headshot of Muhammed Faris, a 22-year-old MERN Stack developer with a confident smile against a cosmic-themed background"
+                    class="w-full h-full object-cover rounded-full cosmic-glow-lg"
+                    onerror="this.src='https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;"
+                  />
+                  <div
+                    class="absolute inset-0 rounded-full bg-gradient-to-br from-accent/20 to-primary/20"
+                  ></div>
+                </div>
+
+                <!-- Floating Elements -->
+                <div
+                  class="absolute top-10 -right-10 animate-float"
+                  style="animation-delay: 0.5s"
+                >
+                  <div
+                    class="w-16 h-16 rounded-full bg-gradient-to-br from-accent-400 to-accent-600 cosmic-glow flex items-center justify-center"
+                  >
+                    <svg
+                      class="w-8 h-8 text-white"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"
+                      />
+                    </svg>
+                  </div>
+                </div>
+                <div
+                  class="absolute bottom-20 -left-10 animate-float"
+                  style="animation-delay: 1s"
+                >
+                  <div
+                    class="w-12 h-12 rounded-full bg-gradient-to-br from-success-400 to-success-600 cosmic-glow flex items-center justify-center"
+                  >
+                    <svg
+                      class="w-6 h-6 text-white"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
+                      />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Personal Story Section -->
+      <section
+        class="section bg-gradient-to-b from-transparent to-surface-900/30"
+      >
+        <div class="container-custom">
+          <div class="max-w-4xl mx-auto">
+            <div class="text-center space-y-4 mb-16 animate-slide-up">
+              <h2 class="heading-2 gradient-text">Origin Story</h2>
+              <p class="body-large text-text-secondary">
+                Every cosmic navigator has a beginning. Here's mine.
+              </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+              <div class="space-y-6 animate-slide-up">
+                <h3 class="heading-3 text-text-primary">
+                  The Spark of Discovery
+                </h3>
+                <div class="space-y-4 text-text-secondary">
+                  <p class="body-base">
+                    At 20, I discovered the infinite possibilities of code. What
+                    started as curiosity about how websites work quickly evolved
+                    into a passionate journey through the digital cosmos. The
+                    first "Hello World" wasn't just text on a screen—it was a
+                    portal to unlimited creativity.
+                  </p>
+                  <p class="body-base">
+                    The MERN stack became my spacecraft of choice, offering the
+                    perfect balance of power and flexibility to build full-scale
+                    applications. Each project taught me that development isn't
+                    just about writing code—it's about solving real problems and
+                    creating experiences that matter.
+                  </p>
+                  <p class="body-base">
+                    Today, I approach every project as a new mission, combining
+                    technical excellence with creative vision to craft digital
+                    universes that inspire and engage users across the vast
+                    expanse of the web.
+                  </p>
+                </div>
+              </div>
+
+              <div class="relative">
+                <div class="card-interactive p-8 space-y-6">
+                  <div class="flex items-center space-x-4">
+                    <div
+                      class="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-accent flex items-center justify-center cosmic-glow-sm"
+                    >
+                      <svg
+                        class="w-6 h-6 text-white"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M13 10V3L4 14h7v7l9-11h-7z"
+                        />
+                      </svg>
+                    </div>
+                    <h4 class="heading-4 text-text-primary">Core Values</h4>
+                  </div>
+                  <div class="space-y-4">
+                    <div class="flex items-start space-x-3">
+                      <div
+                        class="w-2 h-2 bg-accent rounded-full mt-2 flex-shrink-0"
+                      ></div>
+                      <div>
+                        <h5 class="font-semibold text-text-primary">
+                          Innovation First
+                        </h5>
+                        <p class="body-small text-text-secondary">
+                          Always pushing boundaries with cutting-edge solutions
+                        </p>
+                      </div>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                      <div
+                        class="w-2 h-2 bg-success rounded-full mt-2 flex-shrink-0"
+                      ></div>
+                      <div>
+                        <h5 class="font-semibold text-text-primary">
+                          User-Centric Design
+                        </h5>
+                        <p class="body-small text-text-secondary">
+                          Every line of code serves the user experience
+                        </p>
+                      </div>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                      <div
+                        class="w-2 h-2 bg-warning rounded-full mt-2 flex-shrink-0"
+                      ></div>
+                      <div>
+                        <h5 class="font-semibold text-text-primary">
+                          Continuous Learning
+                        </h5>
+                        <p class="body-small text-text-secondary">
+                          The tech universe is infinite—so is my curiosity
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Journey Timeline -->
+      <section class="section">
+        <div class="container-custom">
+          <div class="text-center space-y-4 mb-16 animate-slide-up">
+            <h2 class="heading-2 gradient-text">Mission Timeline</h2>
+            <p class="body-large text-text-secondary max-w-2xl mx-auto">
+              Key milestones in my journey from curious beginner to cosmic code
+              navigator
+            </p>
+          </div>
+
+          <div class="max-w-4xl mx-auto">
+            <div class="relative">
+              <!-- Timeline Line -->
+              <div
+                class="absolute left-8 top-0 bottom-0 w-0.5 bg-gradient-to-b from-accent via-primary to-success"
+              ></div>
+
+              <!-- Timeline Items -->
+              <div class="space-y-12">
+                <!-- 2023 - The Beginning -->
+                <div
+                  class="relative flex items-start space-x-8 animate-slide-up"
+                >
+                  <div
+                    class="relative z-10 w-16 h-16 rounded-full bg-gradient-to-br from-accent to-primary cosmic-glow flex items-center justify-center flex-shrink-0"
+                  >
+                    <span class="font-heading font-bold text-white">2023</span>
+                  </div>
+                  <div class="card-interactive flex-1 p-6">
+                    <div class="space-y-3">
+                      <h3 class="heading-4 text-text-primary">
+                        The Cosmic Awakening
+                      </h3>
+                      <p class="body-base text-text-secondary">
+                        Discovered the world of web development and fell in love
+                        with the endless possibilities of code. Started with
+                        HTML, CSS, and JavaScript fundamentals.
+                      </p>
+                      <div class="flex flex-wrap gap-2">
+                        <span class="badge-primary">HTML</span>
+                        <span class="badge-primary">CSS</span>
+                        <span class="badge-primary">JavaScript</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 2024 - MERN Stack Mastery -->
+                <div
+                  class="relative flex items-start space-x-8 animate-slide-up"
+                >
+                  <div
+                    class="relative z-10 w-16 h-16 rounded-full bg-gradient-to-br from-primary to-success cosmic-glow flex items-center justify-center flex-shrink-0"
+                  >
+                    <span class="font-heading font-bold text-white">2024</span>
+                  </div>
+                  <div class="card-interactive flex-1 p-6">
+                    <div class="space-y-3">
+                      <h3 class="heading-4 text-text-primary">
+                        MERN Stack Mastery
+                      </h3>
+                      <p class="body-base text-text-secondary">
+                        Dove deep into the MERN stack ecosystem. Built multiple
+                        full-stack applications, mastered React hooks, Node.js
+                        APIs, and MongoDB database design.
+                      </p>
+                      <div class="flex flex-wrap gap-2">
+                        <span class="badge-success">MongoDB</span>
+                        <span class="badge-success">Express.js</span>
+                        <span class="badge-success">React</span>
+                        <span class="badge-success">Node.js</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 2025 - Professional Growth -->
+                <div
+                  class="relative flex items-start space-x-8 animate-slide-up"
+                >
+                  <div
+                    class="relative z-10 w-16 h-16 rounded-full bg-gradient-to-br from-success to-accent cosmic-glow flex items-center justify-center flex-shrink-0"
+                  >
+                    <span class="font-heading font-bold text-white">2025</span>
+                  </div>
+                  <div class="card-interactive flex-1 p-6">
+                    <div class="space-y-3">
+                      <h3 class="heading-4 text-text-primary">
+                        Professional Evolution
+                      </h3>
+                      <p class="body-base text-text-secondary">
+                        Evolved my frontend expertise by focusing on TypeScript
+                        and Next.js, building scalable, high-performance web
+                        applications with clean architecture and maintainable
+                        code. Passionate about modern React patterns,
+                        performance optimization, and delivering
+                        production-ready user experiences for real-world
+                        products.
+                      </p>
+                      <div class="flex flex-wrap gap-2">
+                        <span class="badge-accent">TypeScript</span>
+                        <span class="badge-accent">Next.js</span>
+                        <span class="badge-accent">React-Patterns</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Philosophy & Approach -->
+      <section
+        class="section bg-gradient-to-b from-transparent to-surface-900/30"
+      >
+        <div class="container-custom">
+          <div class="max-w-6xl mx-auto">
+            <div class="text-center space-y-4 mb-16 animate-slide-up">
+              <h2 class="heading-2 gradient-text">Development Philosophy</h2>
+              <p class="body-large text-text-secondary">
+                The principles that guide every line of code I write
+              </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+              <!-- User-First Approach -->
+              <div class="card-interactive text-center space-y-6">
+                <div
+                  class="w-20 h-20 mx-auto rounded-full bg-gradient-to-br from-accent to-primary cosmic-glow flex items-center justify-center"
+                >
+                  <svg
+                    class="w-10 h-10 text-white"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197m13.5-9a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0z"
+                    />
+                  </svg>
+                </div>
+                <h3 class="heading-4 text-text-primary">User-First Approach</h3>
+                <p class="body-base text-text-secondary">
+                  Every feature, every interaction, every design decision is
+                  made with the end user in mind. Technology should serve
+                  people, not the other way around.
+                </p>
+              </div>
+
+              <!-- Clean Code Principles -->
+              <div class="card-interactive text-center space-y-6">
+                <div
+                  class="w-20 h-20 mx-auto rounded-full bg-gradient-to-br from-success to-accent cosmic-glow flex items-center justify-center"
+                >
+                  <svg
+                    class="w-10 h-10 text-white"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
+                    />
+                  </svg>
+                </div>
+                <h3 class="heading-4 text-text-primary">
+                  Clean Code Principles
+                </h3>
+                <p class="body-base text-text-secondary">
+                  Code should be readable, maintainable, and elegant. I believe
+                  in writing code that tells a story and can be understood by
+                  future developers.
+                </p>
+              </div>
+
+              <!-- Continuous Innovation -->
+              <div class="card-interactive text-center space-y-6">
+                <div
+                  class="w-20 h-20 mx-auto rounded-full bg-gradient-to-br from-primary to-success cosmic-glow flex items-center justify-center"
+                >
+                  <svg
+                    class="w-10 h-10 text-white"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M13 10V3L4 14h7v7l9-11h-7z"
+                    />
+                  </svg>
+                </div>
+                <h3 class="heading-4 text-text-primary">
+                  Continuous Innovation
+                </h3>
+                <p class="body-base text-text-secondary">
+                  The tech universe is constantly expanding. I stay curious,
+                  embrace new technologies, and always look for better ways to
+                  solve problems.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Achievements & Certifications -->
+      <section class="section">
+        <div class="container-custom">
+          <div class="text-center space-y-4 mb-16 animate-slide-up">
+            <h2 class="heading-2 gradient-text">Achievement Badges</h2>
+            <p class="body-large text-text-secondary">
+              Milestones and certifications earned during my cosmic journey
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- MERN Stack Certification -->
+            <div class="card-interactive text-center space-y-4">
+              <div
+                class="w-16 h-16 mx-auto rounded-full bg-gradient-to-br from-success to-accent cosmic-glow flex items-center justify-center"
+              >
+                <svg
+                  class="w-8 h-8 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"
+                  />
+                </svg>
+              </div>
+              <h3 class="font-heading text-lg font-semibold text-text-primary">
+                MERN Stack Expert
+              </h3>
+              <p class="body-small text-text-secondary">
+                Full-stack development mastery
+              </p>
+            </div>
+
+            <!-- React Advanced -->
+            <div class="card-interactive text-center space-y-4">
+              <div
+                class="w-16 h-16 mx-auto rounded-full bg-gradient-to-br from-accent to-primary cosmic-glow flex items-center justify-center"
+              >
+                <svg
+                  class="w-8 h-8 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"
+                  />
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+                  />
+                </svg>
+              </div>
+              <h3 class="font-heading text-lg font-semibold text-text-primary">
+                React Advanced
+              </h3>
+              <p class="body-small text-text-secondary">
+                Modern React patterns & hooks
+              </p>
+            </div>
+
+            <!-- JavaScript ES6+ -->
+            <div class="card-interactive text-center space-y-4">
+              <div
+                class="w-16 h-16 mx-auto rounded-full bg-gradient-to-br from-warning to-success cosmic-glow flex items-center justify-center"
+              >
+                <svg
+                  class="w-8 h-8 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M13 10V3L4 14h7v7l9-11h-7z"
+                  />
+                </svg>
+              </div>
+              <h3 class="font-heading text-lg font-semibold text-text-primary">
+                JavaScript ES6+
+              </h3>
+              <p class="body-small text-text-secondary">
+                Modern JavaScript mastery
+              </p>
+            </div>
+
+            <!-- Database Design -->
+            <div class="card-interactive text-center space-y-4">
+              <div
+                class="w-16 h-16 mx-auto rounded-full bg-gradient-to-br from-primary to-warning cosmic-glow flex items-center justify-center"
+              >
+                <svg
+                  class="w-8 h-8 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"
+                  />
+                </svg>
+              </div>
+              <h3 class="font-heading text-lg font-semibold text-text-primary">
+                Database Design
+              </h3>
+              <p class="body-small text-text-secondary">MongoDB expertise</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Future Vision -->
+      <section class="section bg-gradient-cosmic relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+          <div
+            class="absolute top-0 left-0 w-96 h-96 bg-accent rounded-full blur-3xl"
+          ></div>
+          <div
+            class="absolute bottom-0 right-0 w-96 h-96 bg-primary rounded-full blur-3xl"
+          ></div>
+        </div>
+        <div class="container-custom relative z-10">
+          <div class="max-w-4xl mx-auto text-center space-y-8">
+            <h2 class="heading-2 text-white">Future Missions</h2>
+            <p class="body-large text-white/80 max-w-2xl mx-auto">
+              The cosmic journey continues. Here's what lies ahead in my
+              exploration of the digital universe.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8 mt-12">
+              <!-- AI Integration -->
+              <div
+                class="bg-white/10 backdrop-blur-sm rounded-xl p-6 space-y-4"
+              >
+                <div
+                  class="w-12 h-12 mx-auto rounded-full bg-gradient-to-br from-accent to-primary cosmic-glow flex items-center justify-center"
+                >
+                  <svg
+                    class="w-6 h-6 text-white"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"
+                    />
+                  </svg>
+                </div>
+                <h3 class="heading-4 text-white">AI Integration</h3>
+                <p class="body-base text-white/80">
+                  Exploring machine learning and AI integration in web
+                  applications to create smarter, more intuitive user
+                  experiences.
+                </p>
+              </div>
+
+              <!-- Mobile Development -->
+              <div
+                class="bg-white/10 backdrop-blur-sm rounded-xl p-6 space-y-4"
+              >
+                <div
+                  class="w-12 h-12 mx-auto rounded-full bg-gradient-to-br from-success to-accent cosmic-glow flex items-center justify-center"
+                >
+                  <svg
+                    class="w-6 h-6 text-white"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 18h.01M8 21h8a1 1 0 001-1V4a1 1 0 00-1-1H8a1 1 0 00-1 1v16a1 1 0 001 1z"
+                    />
+                  </svg>
+                </div>
+                <h3 class="heading-4 text-white">Mobile Development</h3>
+                <p class="body-base text-white/80">
+                  Expanding into React Native and Flutter to bring cosmic
+                  experiences to mobile platforms across the galaxy.
+                </p>
+              </div>
+
+              <!-- Cloud Architecture -->
+              <div
+                class="bg-white/10 backdrop-blur-sm rounded-xl p-6 space-y-4"
+              >
+                <div
+                  class="w-12 h-12 mx-auto rounded-full bg-gradient-to-br from-primary to-success cosmic-glow flex items-center justify-center"
+                >
+                  <svg
+                    class="w-6 h-6 text-white"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M9 19l3 3m0 0l3-3m-3 3V10"
+                    />
+                  </svg>
+                </div>
+                <h3 class="heading-4 text-white">Cloud Architecture</h3>
+                <p class="body-base text-white/80">
+                  Mastering cloud platforms and microservices to build scalable
+                  applications that can handle intergalactic traffic.
+                </p>
+              </div>
+            </div>
+
+            <div class="pt-8">
+              <a href="contact.html" class="btn-accent"> Join the Mission </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 bg-surface-900 cosmic-border-t">
+      <div class="container-custom py-12">
+        <div class="grid md:grid-cols-3 gap-8 mb-8">
+          <!-- Brand -->
+          <div class="space-y-4">
+            <div class="flex items-center space-x-3">
+              <svg
+                class="w-10 h-10"
+                viewBox="0 0 48 48"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="24"
+                  cy="24"
+                  r="22"
+                  stroke="url(#footer-gradient)"
+                  stroke-width="2"
+                />
+                <path
+                  d="M24 8L28 18H38L30 24L34 34L24 28L14 34L18 24L10 18H20L24 8Z"
+                  fill="url(#footer-gradient)"
+                />
+                <defs>
+                  <linearGradient
+                    id="footer-gradient"
+                    x1="0%"
+                    y1="0%"
+                    x2="100%"
+                    y2="100%"
+                  >
+                    <stop offset="0%" style="stop-color: #00d4ff" />
+                    <stop offset="100%" style="stop-color: #360185" />
+                  </linearGradient>
+                </defs>
+              </svg>
+              <span class="font-heading text-xl font-bold gradient-text"
+                >PORTFOLIO</span
+              >
+            </div>
+            <p class="body-small text-text-secondary">
+              Building tomorrow's web experiences today with creativity and
+              technical excellence.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="space-y-4">
+            <h3 class="font-heading text-lg font-semibold text-text-primary">
+              Quick Links
+            </h3>
+            <nav class="flex flex-col space-y-2">
+              <a href="homepage.html" class="link-nav text-sm">Home</a>
+              <a href="skills.html" class="link-nav text-sm">Skills</a>
+              <a href="contact.html" class="link-nav text-sm">Contact</a>
+            </nav>
+          </div>
+
+          <!-- Connect -->
+          <div class="space-y-4">
+            <h3 class="font-heading text-lg font-semibold text-text-primary">
+              Connect
+            </h3>
+            <div class="flex space-x-4">
+              <a
+                href="https://github.com/muhammedfariis"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-text-secondary hover:text-accent transition-colors"
+                aria-label="GitHub"
+              >
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/muhammed-faris-431270375/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-text-secondary hover:text-accent transition-colors"
+                aria-label="LinkedIn"
+              >
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://www.instagram.com/faaris.in/?__pwa=1"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-text-secondary hover:text-accent transition-colors"
+                aria-label="Instagram"
+              >
+                <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 27">
+                  <path
+                    d="M7 2C4.243 2 2 4.243 2 7v10c0 2.757 2.243 5 5 5h10c2.757 0 5-2.243 5-5V7c0-2.757-2.243-5-5-5H7zm10 2a3 3 0 013 3v10a3 3 0 01-3 3H7a3 3 0 01-3-3V7a3 3 0 013-3h10zm-5 3.5A5.5 5.5 0 1017.5 13 5.507 5.507 0 0012 7.5zm0 9A3.5 3.5 0 1115.5 13 3.504 3.504 0 0112 16.5zM18 6.2a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="divider mb-8"></div>
+
+        <div
+          class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0"
+        >
+          <p class="body-small text-text-secondary">
+            © 2025 Muhammed Faris. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Custom Cursor -->
+    <div
+      id="custom-cursor"
+      class="fixed w-6 h-6 border-2 border-accent rounded-full pointer-events-none z-50 transition-transform duration-100 hidden lg:block"
+      style="transform: translate(-50%, -50%)"
+    ></div>
+    <div
+      id="cursor-trail"
+      class="fixed w-2 h-2 bg-accent rounded-full pointer-events-none z-50 opacity-50 hidden lg:block"
+      style="transform: translate(-50%, -50%)"
+    ></div>
+
+    <script>
+      // Mobile Menu Toggle
+      const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      mobileMenuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      // Cosmic Background Animation
+      const canvas = document.getElementById("stars-canvas");
+      const ctx = canvas.getContext("2d");
+      let stars = [];
+      let animationId;
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        initStars();
+      }
+
+      function initStars() {
+        stars = [];
+        const numStars = Math.floor((canvas.width * canvas.height) / 8000);
+        for (let i = 0; i < numStars; i++) {
+          stars.push({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height,
+            radius: Math.random() * 1.5,
+            opacity: Math.random(),
+            speed: Math.random() * 0.5 + 0.1,
+          });
+        }
+      }
+
+      function drawStars() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        stars.forEach((star) => {
+          ctx.beginPath();
+          ctx.arc(star.x, star.y, star.radius, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(0, 212, 255, ${star.opacity})`;
+          ctx.fill();
+
+          // Twinkle effect
+          star.opacity += (Math.random() - 0.5) * 0.02;
+          star.opacity = Math.max(0.1, Math.min(1, star.opacity));
+
+          // Slow drift
+          star.y += star.speed;
+          if (star.y > canvas.height) {
+            star.y = 0;
+            star.x = Math.random() * canvas.width;
+          }
+        });
+        animationId = requestAnimationFrame(drawStars);
+      }
+
+      window.addEventListener("resize", resizeCanvas);
+      resizeCanvas();
+      drawStars();
+
+      // Custom Cursor
+      const cursor = document.getElementById("custom-cursor");
+      const cursorTrail = document.getElementById("cursor-trail");
+      let mouseX = 0,
+        mouseY = 0;
+      let trailX = 0,
+        trailY = 0;
+
+      document.addEventListener("mousemove", (e) => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+        cursor.style.left = mouseX + "px";
+        cursor.style.top = mouseY + "px";
+      });
+
+      function animateTrail() {
+        trailX += (mouseX - trailX) * 0.15;
+        trailY += (mouseY - trailY) * 0.15;
+        cursorTrail.style.left = trailX + "px";
+        cursorTrail.style.top = trailY + "px";
+        requestAnimationFrame(animateTrail);
+      }
+      animateTrail();
+
+      // Cursor hover effects
+      const interactiveElements = document.querySelectorAll(
+        "a, button, .card-hover, .card-interactive"
+      );
+      interactiveElements.forEach((el) => {
+        el.addEventListener("mouseenter", () => {
+          cursor.style.transform = "translate(-50%, -50%) scale(1.5)";
+          cursor.style.borderColor = "#00d4ff";
+        });
+        el.addEventListener("mouseleave", () => {
+          cursor.style.transform = "translate(-50%, -50%) scale(1)";
+          cursor.style.borderColor = "#00d4ff";
+        });
+      });
+
+      // Resume Download
+      document
+        .getElementById("download-resume")
+        .addEventListener("click", function (e) {
+          e.preventDefault();
+          // Create a mock PDF download
+          const link = document.createElement("a");
+          link.href =
+            "data:application/pdf;base64,JVBERi0xLjQKJdPr6eEKMSAwIG9iago8PAovVGl0bGUgKE11aGFtbWVkIEZhcmlzIC0gTUVSTiBTdGFjayBEZXZlbG9wZXIpCi9Qcm9kdWNlciAoRmFyaXMgU3BhY2UgUG9ydGZvbGlvKQovQ3JlYXRpb25EYXRlIChEOjIwMjUxMjI4KQo+PgplbmRvYmoKMiAwIG9iago8PAovVHlwZSAvQ2F0YWxvZwovUGFnZXMgMyAwIFIKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL1R5cGUgL1BhZ2VzCi9LaWRzIFs0IDAgUl0KL0NvdW50IDEKPD4KZW5kb2JqCjQgMCBvYmoKPDwKL1R5cGUgL1BhZ2UKL1BhcmVudCAzIDAgUgovTWVkaWFCb3ggWzAgMCA2MTIgNzkyXQovQ29udGVudHMgNSAwIFIKPj4KZW5kb2JqCjUgMCBvYmoKPDwKL0xlbmd0aCAyMDAKPj4Kc3RyZWFtCkJUCi9GMSAxMiBUZgoxMDAgNzAwIFRkCihNdWhhbW1lZCBGYXJpcyAtIE1FUk4gU3RhY2sgRGV2ZWxvcGVyKSBUagpFVApCVAovRjEgMTAgVGYKMTAwIDY1MCBUZAooRW1haWw6IGZhcmlzQGV4YW1wbGUuY29tKSBUagpFVApCVAovRjEgMTAgVGYKMTAwIDYwMCBUZAooUGhvbmU6ICsxIDIzNCA1NjcgODkwMCkgVGoKRVQKZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDE1NyAwMDAwMCBuIAowMDAwMDAwMjA0IDAwMDAwIG4gCjAwMDAwMDAyNjEgMDAwMDAgbiAKMDAwMDAwMDM2NCAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9TaXplIDYKL1Jvb3QgMiAwIFIKPj4Kc3RhcnR4cmVmCjYxNAolJUVPRgo=";
+          link.download = "Muhammed_Faris_Resume.pdf";
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+        });
+
+      // Smooth scroll for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            });
+          }
+        });
+      });
+
+      // Intersection Observer for animations
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -100px 0px",
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("animate-slide-up");
+          }
+        });
+      }, observerOptions);
+
+      document
+        .querySelectorAll(".card, .card-hover, .card-interactive")
+        .forEach((el) => {
+          observer.observe(el);
+        });
+
+      // Timeline animation on scroll
+      const timelineItems = document.querySelectorAll(
+        ".relative.flex.items-start.space-x-8"
+      );
+      const timelineObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry, index) => {
+            if (entry.isIntersecting) {
+              setTimeout(() => {
+                entry.target.style.opacity = "1";
+                entry.target.style.transform = "translateY(0)";
+              }, index * 200);
+            }
+          });
+        },
+        { threshold: 0.3 }
+      );
+
+      timelineItems.forEach((item) => {
+        item.style.opacity = "0";
+        item.style.transform = "translateY(30px)";
+        item.style.transition = "all 0.6s ease-out";
+        timelineObserver.observe(item);
+      });
+    </script>
+    <script
+      id="dhws-dataInjector"
+      src="../public/dhws-data-injector.js"
+    ></script>
+  </body>
+</html>

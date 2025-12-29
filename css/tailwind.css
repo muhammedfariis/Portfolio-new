@@ -1,0 +1,443 @@
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primary Colors - Cosmic Purple Spectrum */
+    --color-primary: #360185; /* cosmic-purple-600 */
+    --color-primary-50: #f5f0ff; /* cosmic-purple-50 */
+    --color-primary-100: #e6d9ff; /* cosmic-purple-100 */
+    --color-primary-200: #d1b3ff; /* cosmic-purple-200 */
+    --color-primary-300: #b380ff; /* cosmic-purple-300 */
+    --color-primary-400: #8c4dff; /* cosmic-purple-400 */
+    --color-primary-500: #6b1aff; /* cosmic-purple-500 */
+    --color-primary-600: #360185; /* cosmic-purple-600 */
+    --color-primary-700: #2a0166; /* cosmic-purple-700 */
+    --color-primary-800: #1f0147; /* cosmic-purple-800 */
+    --color-primary-900: #140029; /* cosmic-purple-900 */
+
+    /* Secondary Colors - Deep Space Foundation */
+    --color-secondary: #1a0d3d; /* deep-space-600 */
+    --color-secondary-50: #f0eef5; /* deep-space-50 */
+    --color-secondary-100: #d9d4e6; /* deep-space-100 */
+    --color-secondary-200: #b3a8cc; /* deep-space-200 */
+    --color-secondary-300: #8c7db3; /* deep-space-300 */
+    --color-secondary-400: #665299; /* deep-space-400 */
+    --color-secondary-500: #402680; /* deep-space-500 */
+    --color-secondary-600: #1a0d3d; /* deep-space-600 */
+    --color-secondary-700: #150a30; /* deep-space-700 */
+    --color-secondary-800: #0f0723; /* deep-space-800 */
+    --color-secondary-900: #0a0417; /* deep-space-900 */
+
+    /* Accent Colors - Stellar Highlights */
+    --color-accent: #00d4ff; /* stellar-blue-500 */
+    --color-accent-50: #e6f9ff; /* stellar-blue-50 */
+    --color-accent-100: #ccf3ff; /* stellar-blue-100 */
+    --color-accent-200: #99e7ff; /* stellar-blue-200 */
+    --color-accent-300: #66dbff; /* stellar-blue-300 */
+    --color-accent-400: #33cfff; /* stellar-blue-400 */
+    --color-accent-500: #00d4ff; /* stellar-blue-500 */
+    --color-accent-600: #00a3cc; /* stellar-blue-600 */
+    --color-accent-700: #007a99; /* stellar-blue-700 */
+    --color-accent-800: #005266; /* stellar-blue-800 */
+    --color-accent-900: #002933; /* stellar-blue-900 */
+
+    /* Background Colors - Infinite Space Canvas */
+    --color-background: #0a0a0f; /* space-black-900 */
+    --color-background-50: #f5f5f6; /* space-black-50 */
+    --color-background-100: #e6e6e8; /* space-black-100 */
+    --color-background-200: #ccccce; /* space-black-200 */
+    --color-background-300: #b3b3b5; /* space-black-300 */
+    --color-background-400: #99999c; /* space-black-400 */
+    --color-background-500: #808083; /* space-black-500 */
+    --color-background-600: #4d4d52; /* space-black-600 */
+    --color-background-700: #333338; /* space-black-700 */
+    --color-background-800: #1a1a1f; /* space-black-800 */
+    --color-background-900: #0a0a0f; /* space-black-900 */
+
+    /* Surface Colors - Elevated Panels */
+    --color-surface: #1e1e2e; /* cosmic-surface-600 */
+    --color-surface-50: #f7f7f9; /* cosmic-surface-50 */
+    --color-surface-100: #e8e8ed; /* cosmic-surface-100 */
+    --color-surface-200: #d1d1db; /* cosmic-surface-200 */
+    --color-surface-300: #babac9; /* cosmic-surface-300 */
+    --color-surface-400: #a3a3b7; /* cosmic-surface-400 */
+    --color-surface-500: #5c5c73; /* cosmic-surface-500 */
+    --color-surface-600: #1e1e2e; /* cosmic-surface-600 */
+    --color-surface-700: #181824; /* cosmic-surface-700 */
+    --color-surface-800: #12121a; /* cosmic-surface-800 */
+    --color-surface-900: #0c0c11; /* cosmic-surface-900 */
+
+    /* Text Colors */
+    --color-text-primary: #ffffff; /* white */
+    --color-text-secondary: #b8b8cc; /* nebula-grey-400 */
+    --color-text-tertiary: #8c8ca3; /* nebula-grey-500 */
+
+    /* Status Colors */
+    --color-success: #00ff88; /* mission-green-500 */
+    --color-success-50: #e6fff5; /* mission-green-50 */
+    --color-success-100: #ccffeb; /* mission-green-100 */
+    --color-success-200: #99ffd6; /* mission-green-200 */
+    --color-success-300: #66ffc2; /* mission-green-300 */
+    --color-success-400: #33ffad; /* mission-green-400 */
+    --color-success-500: #00ff88; /* mission-green-500 */
+    --color-success-600: #00cc6d; /* mission-green-600 */
+    --color-success-700: #009952; /* mission-green-700 */
+    --color-success-800: #006636; /* mission-green-800 */
+    --color-success-900: #00331b; /* mission-green-900 */
+
+    --color-warning: #ffaa00; /* cosmic-orange-500 */
+    --color-warning-50: #fff8e6; /* cosmic-orange-50 */
+    --color-warning-100: #fff0cc; /* cosmic-orange-100 */
+    --color-warning-200: #ffe199; /* cosmic-orange-200 */
+    --color-warning-300: #ffd266; /* cosmic-orange-300 */
+    --color-warning-400: #ffc333; /* cosmic-orange-400 */
+    --color-warning-500: #ffaa00; /* cosmic-orange-500 */
+    --color-warning-600: #cc8800; /* cosmic-orange-600 */
+    --color-warning-700: #996600; /* cosmic-orange-700 */
+    --color-warning-800: #664400; /* cosmic-orange-800 */
+    --color-warning-900: #332200; /* cosmic-orange-900 */
+
+    --color-error: #ff4466; /* alert-red-500 */
+    --color-error-50: #ffebef; /* alert-red-50 */
+    --color-error-100: #ffd6de; /* alert-red-100 */
+    --color-error-200: #ffadbd; /* alert-red-200 */
+    --color-error-300: #ff849c; /* alert-red-300 */
+    --color-error-400: #ff5b7b; /* alert-red-400 */
+    --color-error-500: #ff4466; /* alert-red-500 */
+    --color-error-600: #cc3652; /* alert-red-600 */
+    --color-error-700: #99293d; /* alert-red-700 */
+    --color-error-800: #661b29; /* alert-red-800 */
+    --color-error-900: #330e14; /* alert-red-900 */
+
+    /* Spacing & Sizing */
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+    --spacing-2xl: 3rem;
+    --spacing-3xl: 4rem;
+
+    /* Border Radius */
+    --radius-sm: 0.25rem;
+    --radius-md: 0.5rem;
+    --radius-lg: 0.75rem;
+    --radius-xl: 1rem;
+    --radius-2xl: 1.5rem;
+    --radius-full: 9999px;
+
+    /* Transitions */
+    --transition-fast: 150ms;
+    --transition-base: 300ms;
+    --transition-slow: 600ms;
+    --transition-timing: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+*  {
+    
+  }
+
+  body {
+    @apply bg-background text-text-primary font-body antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Cosmic Glow Effects */
+  .cosmic-glow-sm {
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.2);
+  }
+
+  .cosmic-glow {
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+  }
+
+  .cosmic-glow-lg {
+    box-shadow: 0 0 40px rgba(0, 212, 255, 0.4);
+  }
+
+  .cosmic-ambient {
+    box-shadow: 0 0 40px rgba(0, 212, 255, 0.1);
+  }
+
+  /* Cosmic Border Effects */
+  .cosmic-border {
+    border: 1px solid rgba(0, 212, 255, 0.2);
+  }
+
+  .cosmic-border-glow {
+    border: 1px solid rgba(0, 212, 255, 0.4);
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.2);
+  }
+
+  /* Smooth Scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--color-background);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-primary);
+    border-radius: var(--radius-full);
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-accent);
+  }
+}
+
+@layer components {
+  /* Typography Components */
+  .heading-hero {
+    @apply font-heading text-5xl md:text-6xl lg:text-7xl font-black tracking-tight;
+  }
+
+  .heading-1 {
+    @apply font-heading text-4xl md:text-5xl font-bold tracking-tight;
+  }
+
+  .heading-2 {
+    @apply font-heading text-3xl md:text-4xl font-bold tracking-tight;
+  }
+
+  .heading-3 {
+    @apply font-heading text-2xl md:text-3xl font-bold;
+  }
+
+  .heading-4 {
+    @apply font-heading text-xl md:text-2xl font-bold;
+  }
+
+  .body-large {
+    @apply font-body text-lg font-normal;
+  }
+
+  .body-base {
+    @apply font-body text-base font-normal;
+  }
+
+  .body-small {
+    @apply font-body text-sm font-light;
+  }
+
+  .cta-text {
+    @apply font-cta text-base md:text-lg font-semibold tracking-wide uppercase;
+  }
+
+  .code-text {
+    @apply font-mono text-sm font-normal;
+  }
+
+  /* Button Components */
+.btn-primary  {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-primary text-text-primary font-cta font-semibold rounded-lg transition-all duration-300 hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-background;
+  }
+.btn-secondary  {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-surface text-text-primary font-cta font-semibold rounded-lg cosmic-border transition-all duration-300 hover:bg-surface-700 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-background;
+  }
+
+  .btn-accent {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-accent text-background font-cta font-semibold rounded-lg transition-all duration-300 hover:bg-accent-600 cosmic-glow focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-background;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center px-6 py-3 text-text-primary font-cta font-semibold rounded-lg transition-all duration-300 hover:bg-surface-800 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-background;
+  }
+
+  /* Card Components */
+  .card {
+    @apply bg-surface rounded-xl p-6 cosmic-ambient cosmic-border transition-all duration-300;
+  }
+.card-hover  {
+    @apply card hover:scale-105 cursor-pointer;
+  }
+
+  .card-interactive {
+    @apply card-hover hover:bg-surface-700;
+  }
+
+  /* Form Components */
+.input  {
+    @apply w-full px-4 py-3 bg-surface text-text-primary rounded-lg cosmic-border focus:outline-none focus:ring-2 focus:ring-accent/20 transition-all duration-300 placeholder:text-text-secondary;
+  }
+
+  .textarea {
+    @apply input resize-none min-h-[120px];
+  }
+
+  .label {
+    @apply block text-sm font-medium text-text-secondary mb-2;
+  }
+
+  /* Link Components */
+  .link {
+    @apply text-accent hover:text-accent-400 transition-colors duration-300 underline-offset-4 hover:underline;
+  }
+
+  .link-nav {
+    @apply text-text-primary hover:text-accent transition-colors duration-300 font-medium;
+  }
+
+  /* Badge Components */
+  .badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-medium;
+  }
+
+  .badge-primary {
+    @apply badge bg-primary/20 text-primary-300 cosmic-border;
+  }
+
+  .badge-accent {
+    @apply badge bg-accent/20 text-accent-300 border border-accent/30;
+  }
+
+  .badge-success {
+    @apply badge bg-success/20 text-success-300 border border-success/30;
+  }
+
+  /* Section Components */
+  .section {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+
+  .container-custom {
+    @apply container mx-auto px-4 md:px-6 lg:px-8;
+  }
+
+  /* Divider */
+  .divider {
+    @apply h-px bg-gradient-to-r from-transparent via-accent/30 to-transparent;
+  }
+}
+
+@layer utilities {
+  /* Animation Utilities */
+  .animate-fade-in {
+    animation: fadeIn var(--transition-base) var(--transition-timing);
+  }
+
+  .animate-slide-up {
+    animation: slideUp var(--transition-slow) var(--transition-timing);
+  }
+
+  .animate-slide-down {
+    animation: slideDown var(--transition-slow) var(--transition-timing);
+  }
+
+  .animate-scale-in {
+    animation: scaleIn var(--transition-base) var(--transition-timing);
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-pulse-glow {
+    animation: pulseGlow 2s ease-in-out infinite;
+  }
+
+  /* Gradient Utilities */
+  .gradient-cosmic {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  }
+
+  .gradient-stellar {
+    background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-primary) 100%);
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-primary) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Backdrop Utilities */
+  .backdrop-cosmic {
+    backdrop-filter: blur(12px) saturate(180%);
+    background-color: rgba(26, 13, 61, 0.8);
+  }
+
+  /* Text Shadow Utilities */
+  .text-glow {
+    text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+  }
+
+  .text-glow-strong {
+    text-shadow: 0 0 30px rgba(0, 212, 255, 0.8);
+  }
+}
+
+/* Keyframe Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(0, 212, 255, 0.6);
+  }
+}
